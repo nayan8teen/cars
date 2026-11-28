@@ -1,0 +1,318 @@
+{
+  "downloaded": [
+    {
+      "model_key": "carnival-mpv-hybrid",
+      "dam_model": "carnival-hev",
+      "target_year": 2026,
+      "resolved_year": 2027,
+      "trim": "sx-prestige",
+      "hex": "b6b7bd",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/carnival-hev/2027/trims/sx-prestige/exterior/b6b7bd/360",
+      "slug": "kia_carnival_4th_gen",
+      "platform": "KIA_CARNIVAL_4TH_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "ev6",
+      "dam_model": "ev6",
+      "target_year": 2024,
+      "resolved_year": 2025,
+      "trim": "gt-line-awd",
+      "hex": "adb4c0",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev6/2025/trims/gt-line-awd/exterior/adb4c0/360",
+      "slug": "kia_ev6",
+      "platform": "KIA_EV6",
+      "frames": 36
+    },
+    {
+      "model_key": "ev6",
+      "dam_model": "ev6",
+      "target_year": 2026,
+      "resolved_year": 2026,
+      "trim": "gt-line-awd",
+      "hex": "adb4c0",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev6/2026/trims/gt-line-awd/exterior/adb4c0/360",
+      "slug": "kia_ev6_2025",
+      "platform": "KIA_EV6_2025",
+      "frames": 36
+    },
+    {
+      "model_key": "ev9",
+      "dam_model": "ev9",
+      "target_year": 2026,
+      "resolved_year": 2026,
+      "trim": "gt-line-awd",
+      "hex": "077fbe",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev9/2026/trims/gt-line-awd/exterior/077fbe/360",
+      "slug": "kia_ev9",
+      "platform": "KIA_EV9",
+      "frames": 36
+    },
+    {
+      "model_key": "k5",
+      "dam_model": "k5",
+      "target_year": 2024,
+      "resolved_year": 2027,
+      "trim": "gt-gt1-pkg",
+      "hex": "001a89",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/k5/2027/trims/gt-gt1-pkg/exterior/001a89/360",
+      "slug": "kia_k5_2021",
+      "platform": "KIA_K5_2021",
+      "frames": 36
+    },
+    {
+      "model_key": "k5",
+      "dam_model": "k5",
+      "target_year": 2022,
+      "resolved_year": 2027,
+      "trim": "gt-gt1-pkg",
+      "hex": "001a89",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/k5/2027/trims/gt-gt1-pkg/exterior/001a89/360",
+      "slug": "kia_k5_hev_2020",
+      "platform": "KIA_K5_HEV_2020",
+      "frames": 36
+    },
+    {
+      "model_key": "niro-ev",
+      "dam_model": "niro-ev",
+      "target_year": 2024,
+      "resolved_year": 2024,
+      "trim": "wave",
+      "hex": "ffffff",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro-ev/2024/trims/wave/exterior/ffffff/360",
+      "slug": "kia_niro_ev",
+      "platform": "KIA_NIRO_EV",
+      "frames": 36
+    },
+    {
+      "model_key": "niro-ev",
+      "dam_model": "niro-ev",
+      "target_year": 2025,
+      "resolved_year": 2025,
+      "trim": "wave",
+      "hex": "ffffff",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro-ev/2025/trims/wave/exterior/ffffff/360",
+      "slug": "kia_niro_ev_2nd_gen",
+      "platform": "KIA_NIRO_EV_2ND_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "niro",
+      "dam_model": "niro",
+      "target_year": 2022,
+      "resolved_year": 2027,
+      "trim": "sx-touring",
+      "hex": "6c615b",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro/2027/trims/sx-touring/exterior/6c615b/360",
+      "slug": "kia_niro_hev_2021",
+      "platform": "KIA_NIRO_HEV_2021",
+      "frames": 36
+    },
+    {
+      "model_key": "niro",
+      "dam_model": "niro",
+      "target_year": 2024,
+      "resolved_year": 2027,
+      "trim": "sx-touring",
+      "hex": "6c615b",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro/2027/trims/sx-touring/exterior/6c615b/360",
+      "slug": "kia_niro_hev_2nd_gen",
+      "platform": "KIA_NIRO_HEV_2ND_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "niro-phev",
+      "dam_model": "niro-phev",
+      "target_year": 2020,
+      "resolved_year": 2026,
+      "trim": "sx-touring",
+      "hex": "ffffff",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro-phev/2026/trims/sx-touring/exterior/ffffff/360",
+      "slug": "kia_niro_phev",
+      "platform": "KIA_NIRO_PHEV",
+      "frames": 36
+    },
+    {
+      "model_key": "niro-phev",
+      "dam_model": "niro-phev",
+      "target_year": 2022,
+      "resolved_year": 2026,
+      "trim": "sx-touring",
+      "hex": "ffffff",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro-phev/2026/trims/sx-touring/exterior/ffffff/360",
+      "slug": "kia_niro_phev_2022",
+      "platform": "KIA_NIRO_PHEV_2022",
+      "frames": 36
+    },
+    {
+      "model_key": "seltos",
+      "dam_model": "seltos",
+      "target_year": 2021,
+      "resolved_year": 2027,
+      "trim": "x-line-sx-awd-prestige-pkg",
+      "hex": "bda381",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/seltos/2027/trims/x-line-sx-awd-prestige-pkg/exterior/bda381/360",
+      "slug": "kia_seltos",
+      "platform": "KIA_SELTOS",
+      "frames": 36
+    },
+    {
+      "model_key": "sorento",
+      "dam_model": "sorento",
+      "target_year": 2019,
+      "resolved_year": 2027,
+      "trim": "x-pro-sx-prestige",
+      "hex": "625e57",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sorento/2027/trims/x-pro-sx-prestige/exterior/625e57/360",
+      "slug": "kia_sorento",
+      "platform": "KIA_SORENTO",
+      "frames": 36
+    },
+    {
+      "model_key": "sorento",
+      "dam_model": "sorento",
+      "target_year": 2023,
+      "resolved_year": 2027,
+      "trim": "x-pro-sx-prestige",
+      "hex": "625e57",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sorento/2027/trims/x-pro-sx-prestige/exterior/625e57/360",
+      "slug": "kia_sorento_4th_gen",
+      "platform": "KIA_SORENTO_4TH_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "sorento-hybrid",
+      "dam_model": "sorento-hev",
+      "target_year": 2023,
+      "resolved_year": 2027,
+      "trim": "x-line-sx-prestige",
+      "hex": "738ba5",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sorento-hev/2027/trims/x-line-sx-prestige/exterior/738ba5/360",
+      "slug": "kia_sorento_hev_4th_gen",
+      "platform": "KIA_SORENTO_HEV_4TH_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "sorento-hybrid",
+      "dam_model": "sorento-hev",
+      "target_year": 2026,
+      "resolved_year": 2026,
+      "trim": "x-line-sx-prestige",
+      "hex": "738ba5",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sorento-hev/2026/trims/x-line-sx-prestige/exterior/738ba5/360",
+      "slug": "kia_sorento_hev_4th_gen_lfa2",
+      "platform": "KIA_SORENTO_HEV_4TH_GEN_LFA2",
+      "frames": 36
+    },
+    {
+      "model_key": "sportage",
+      "dam_model": "sportage",
+      "target_year": 2026,
+      "resolved_year": 2026,
+      "trim": "x-pro-prestige-awd",
+      "hex": "adb4c1",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sportage/2026/trims/x-pro-prestige-awd/exterior/adb4c1/360",
+      "slug": "kia_sportage_2026",
+      "platform": "KIA_SPORTAGE_2026",
+      "frames": 36
+    },
+    {
+      "model_key": "sportage",
+      "dam_model": "sportage",
+      "target_year": 2024,
+      "resolved_year": 2026,
+      "trim": "x-pro-prestige-awd",
+      "hex": "adb4c1",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sportage/2026/trims/x-pro-prestige-awd/exterior/adb4c1/360",
+      "slug": "kia_sportage_5th_gen",
+      "platform": "KIA_SPORTAGE_5TH_GEN",
+      "frames": 36
+    },
+    {
+      "model_key": "sportage-hybrid",
+      "dam_model": "sportage-hybrid",
+      "target_year": 2026,
+      "resolved_year": 2026,
+      "trim": "sx-prestige-awd",
+      "hex": "262827",
+      "base_360": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sportage-hybrid/2026/trims/sx-prestige-awd/exterior/262827/360",
+      "slug": "kia_sportage_hev_2026",
+      "platform": "KIA_SPORTAGE_HEV_2026",
+      "frames": 36
+    }
+  ],
+  "missing": [
+    {
+      "slug": "kia_ceed",
+      "platform": "KIA_CEED",
+      "latest_year": 2021,
+      "model": "Ceed"
+    },
+    {
+      "slug": "kia_ceed_phev",
+      "platform": "KIA_CEED_PHEV",
+      "latest_year": 2021,
+      "model": "Ceed Plug-in Hybrid"
+    },
+    {
+      "slug": "kia_ceed_phev_2022_non_scc",
+      "platform": "KIA_CEED_PHEV_2022_NON_SCC",
+      "latest_year": 2022,
+      "model": "Ceed Plug-in Hybrid Non-SCC"
+    },
+    {
+      "slug": "kia_forte",
+      "platform": "KIA_FORTE",
+      "latest_year": 2023,
+      "model": "Forte"
+    },
+    {
+      "slug": "kia_forte_2019_non_scc",
+      "platform": "KIA_FORTE_2019_NON_SCC",
+      "latest_year": 2019,
+      "model": "Forte Non-SCC"
+    },
+    {
+      "slug": "kia_k7_2017",
+      "platform": "KIA_K7_2017",
+      "latest_year": 2017,
+      "model": "K7"
+    },
+    {
+      "slug": "kia_k8_hev_1st_gen",
+      "platform": "KIA_K8_HEV_1ST_GEN",
+      "latest_year": 2023,
+      "model": "K8 Hybrid (with HDA II)"
+    },
+    {
+      "slug": "kia_optima_g4",
+      "platform": "KIA_OPTIMA_G4",
+      "latest_year": 2017,
+      "model": "Optima"
+    },
+    {
+      "slug": "kia_optima_g4_fl",
+      "platform": "KIA_OPTIMA_G4_FL",
+      "latest_year": 2020,
+      "model": "Optima"
+    },
+    {
+      "slug": "kia_optima_h_g4_fl",
+      "platform": "KIA_OPTIMA_H_G4_FL",
+      "latest_year": 2019,
+      "model": "Optima Hybrid"
+    },
+    {
+      "slug": "kia_stinger",
+      "platform": "KIA_STINGER",
+      "latest_year": 2020,
+      "model": "Stinger"
+    },
+    {
+      "slug": "kia_stinger_2022",
+      "platform": "KIA_STINGER_2022",
+      "latest_year": 2023,
+      "model": "Stinger"
+    }
+  ]
+}

@@ -1,0 +1,876 @@
+{
+  "downloaded_count": 140,
+  "still_missing_count": 4,
+  "downloaded": [
+    {
+      "slug": "audi_q2_mk1",
+      "make": "Audi",
+      "match": "audi/q2/2021",
+      "url": "https://carimage.dev/images/previews/audi/q2/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "audi_q3_mk2",
+      "make": "Audi",
+      "match": "audi/q3/2025",
+      "url": "https://carimage.dev/images/previews/audi/q3/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "cadillac_escalade_esv",
+      "make": "Cadillac",
+      "match": "cadillac/escalade-esv/2021",
+      "url": "https://carimage.dev/images/previews/cadillac/escalade-esv/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "cadillac_escalade_esv_2019",
+      "make": "Cadillac",
+      "match": "cadillac/escalade-esv/2021",
+      "url": "https://carimage.dev/images/previews/cadillac/escalade-esv/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_bolt_euv",
+      "make": "Chevrolet",
+      "match": "chevrolet/bolt-ev/2023",
+      "url": "https://carimage.dev/images/previews/chevrolet/bolt-ev/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc",
+      "make": "Chevrolet",
+      "match": "chevrolet/bolt-ev/2016",
+      "url": "https://carimage.dev/images/previews/chevrolet/bolt-ev/2016/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc_1st_gen",
+      "make": "Chevrolet",
+      "match": "chevrolet/bolt-ev/2021",
+      "url": "https://carimage.dev/images/previews/chevrolet/bolt-ev/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc_2nd_gen",
+      "make": "Chevrolet",
+      "match": "chevrolet/bolt-ev/2023",
+      "url": "https://carimage.dev/images/previews/chevrolet/bolt-ev/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_silverado",
+      "make": "Chevrolet",
+      "match": "chevrolet/silverado/2021",
+      "url": "https://carimage.dev/images/previews/chevrolet/silverado/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chevrolet_volt_2019",
+      "make": "Chevrolet",
+      "match": "chevrolet/volt/2019",
+      "url": "https://carimage.dev/images/previews/chevrolet/volt/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chrysler_pacifica_2018",
+      "make": "Chrysler",
+      "match": "chrysler/pacifica/2021",
+      "url": "https://carimage.dev/images/previews/chrysler/pacifica/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chrysler_pacifica_2018_hybrid",
+      "make": "Chrysler",
+      "match": "chrysler/pacifica-hybrid/2020",
+      "url": "https://carimage.dev/images/previews/chrysler/pacifica-hybrid/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chrysler_pacifica_2019_hybrid",
+      "make": "Chrysler",
+      "match": "chrysler/pacifica-hybrid/2024",
+      "url": "https://carimage.dev/images/previews/chrysler/pacifica-hybrid/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "chrysler_pacifica_2020",
+      "make": "Chrysler",
+      "match": "chrysler/pacifica/2023",
+      "url": "https://carimage.dev/images/previews/chrysler/pacifica/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "cupra_born_mk1",
+      "make": "CUPRA",
+      "match": "cupra/born/2026",
+      "url": "https://carimage.dev/images/previews/cupra/born/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "dodge_durango",
+      "make": "Dodge",
+      "match": "dodge/durango/2021",
+      "url": "https://carimage.dev/images/previews/dodge/durango/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_bronco_sport_mk1",
+      "make": "Ford",
+      "match": "ford/bronco/2024",
+      "url": "https://carimage.dev/images/previews/ford/bronco/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_escape_mk4",
+      "make": "Ford",
+      "match": "ford/escape/2023",
+      "url": "https://carimage.dev/images/previews/ford/escape/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_escape_mk4_5",
+      "make": "Ford",
+      "match": "ford/escape/2024",
+      "url": "https://carimage.dev/images/previews/ford/escape/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_expedition_mk4",
+      "make": "Ford",
+      "match": "ford/expedition/2024",
+      "url": "https://carimage.dev/images/previews/ford/expedition/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_explorer_mk6",
+      "make": "Ford",
+      "match": "ford/explorer/2024",
+      "url": "https://carimage.dev/images/previews/ford/explorer/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_focus_mk4",
+      "make": "Ford",
+      "match": "ford/focus/2025",
+      "url": "https://carimage.dev/images/previews/ford/focus/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_f_150_lightning_mk1",
+      "make": "Ford",
+      "match": "ford/f-150-lightning/2023",
+      "url": "https://carimage.dev/images/previews/ford/f-150-lightning/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_f_150_mk14",
+      "make": "Ford",
+      "match": "ford/f-150/2023",
+      "url": "https://carimage.dev/images/previews/ford/f-150/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_maverick_mk1",
+      "make": "Ford",
+      "match": "ford/maverick/2024",
+      "url": "https://carimage.dev/images/previews/ford/maverick/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_mustang_mach_e_mk1",
+      "make": "Ford",
+      "match": "ford/mustang-mach-e/2024",
+      "url": "https://carimage.dev/images/previews/ford/mustang-mach-e/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ford_ranger_mk2",
+      "make": "Ford",
+      "match": "ford/ranger/2024",
+      "url": "https://carimage.dev/images/previews/ford/ranger/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "gmc_acadia",
+      "make": "GMC",
+      "match": "gmc/acadia/2018",
+      "url": "https://carimage.dev/images/previews/gmc/acadia/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_accord",
+      "make": "Honda",
+      "match": "honda/accord/2022",
+      "url": "https://carimage.dev/images/previews/honda/accord/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_accord_11g",
+      "make": "Honda",
+      "match": "honda/accord/2026",
+      "url": "https://carimage.dev/images/previews/honda/accord/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_city_7g",
+      "make": "Honda",
+      "match": "honda/city/2023",
+      "url": "https://carimage.dev/images/previews/honda/city/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_civic",
+      "make": "Honda",
+      "match": "honda/civic/2018",
+      "url": "https://carimage.dev/images/previews/honda/civic/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_civic_2022",
+      "make": "Honda",
+      "match": "honda/civic/2026",
+      "url": "https://carimage.dev/images/previews/honda/civic/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_civic_bosch",
+      "make": "Honda",
+      "match": "honda/civic/2021",
+      "url": "https://carimage.dev/images/previews/honda/civic/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_clarity",
+      "make": "Honda",
+      "match": "honda/clarity/2021",
+      "url": "https://carimage.dev/images/previews/honda/clarity/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_crv",
+      "make": "Honda",
+      "match": "honda/cr-v/2016",
+      "url": "https://carimage.dev/images/previews/honda/cr-v/2016/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_crv_5g",
+      "make": "Honda",
+      "match": "honda/cr-v/2022",
+      "url": "https://carimage.dev/images/previews/honda/cr-v/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_crv_6g",
+      "make": "Honda",
+      "match": "honda/cr-v/2027",
+      "url": "https://carimage.dev/images/previews/honda/cr-v/2027/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_crv_hybrid",
+      "make": "Honda",
+      "match": "honda/cr-v/2022",
+      "url": "https://carimage.dev/images/previews/honda/cr-v/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_e",
+      "make": "Honda",
+      "match": "honda/e/2023",
+      "url": "https://carimage.dev/images/previews/honda/e/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_fit",
+      "make": "Honda",
+      "match": "honda/fit/2020",
+      "url": "https://carimage.dev/images/previews/honda/fit/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_freed",
+      "make": "Honda",
+      "match": "honda/freed/2010",
+      "url": "https://carimage.dev/images/previews/honda/freed/2010/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_hrv",
+      "make": "Honda",
+      "match": "honda/hr-v/2022",
+      "url": "https://carimage.dev/images/previews/honda/hr-v/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_hrv_3g",
+      "make": "Honda",
+      "match": "honda/hr-v/2027",
+      "url": "https://carimage.dev/images/previews/honda/hr-v/2027/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_insight",
+      "make": "Honda",
+      "match": "honda/insight/2022",
+      "url": "https://carimage.dev/images/previews/honda/insight/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_odyssey",
+      "make": "Honda",
+      "match": "honda/odyssey/2020",
+      "url": "https://carimage.dev/images/previews/honda/odyssey/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_odyssey_5g_mmr",
+      "make": "Honda",
+      "match": "honda/odyssey/2026",
+      "url": "https://carimage.dev/images/previews/honda/odyssey/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_odyssey_twn",
+      "make": "Honda",
+      "match": "honda/odyssey/2021",
+      "url": "https://carimage.dev/images/previews/honda/odyssey/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_passport_4g",
+      "make": "Honda",
+      "match": "honda/passport/2026",
+      "url": "https://carimage.dev/images/previews/honda/passport/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_pilot",
+      "make": "Honda",
+      "match": "honda/passport/2025",
+      "url": "https://carimage.dev/images/previews/honda/passport/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_pilot_4g",
+      "make": "Honda",
+      "match": "honda/pilot/2025",
+      "url": "https://carimage.dev/images/previews/honda/pilot/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_pilot_4g_mmr",
+      "make": "Honda",
+      "match": "honda/pilot/2026",
+      "url": "https://carimage.dev/images/previews/honda/pilot/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_prelude_6g",
+      "make": "Honda",
+      "match": "honda/prelude/2025",
+      "url": "https://carimage.dev/images/previews/honda/prelude/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "honda_ridgeline",
+      "make": "Honda",
+      "match": "honda/ridgeline/2026",
+      "url": "https://carimage.dev/images/previews/honda/ridgeline/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_azera_6th_gen",
+      "make": "Hyundai",
+      "match": "hyundai/azera/2018",
+      "url": "https://carimage.dev/images/previews/hyundai/azera/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_azera_hev_6th_gen",
+      "make": "Hyundai",
+      "match": "hyundai/azera/2018",
+      "url": "https://carimage.dev/images/previews/hyundai/azera/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_azera_hev_7th_gen",
+      "make": "Hyundai",
+      "match": "hyundai/azera/2018",
+      "url": "https://carimage.dev/images/previews/hyundai/azera/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2019",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_6",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq-6/2024",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq-6/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_ev_2020",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2020",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_ev_ltd",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2019",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_hev_2022",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2022",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_phev",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2022",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_ioniq_phev_2019",
+      "make": "Hyundai",
+      "match": "hyundai/ioniq/2019",
+      "url": "https://carimage.dev/images/previews/hyundai/ioniq/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona",
+      "make": "Hyundai",
+      "match": "hyundai/kona/2020",
+      "url": "https://carimage.dev/images/previews/hyundai/kona/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_2022",
+      "make": "Hyundai",
+      "match": "hyundai/kona/2023",
+      "url": "https://carimage.dev/images/previews/hyundai/kona/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_2nd_gen",
+      "make": "Hyundai",
+      "match": "hyundai/kona/2026",
+      "url": "https://carimage.dev/images/previews/hyundai/kona/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_ev",
+      "make": "Hyundai",
+      "match": "hyundai/kona-electric/2022",
+      "url": "https://carimage.dev/images/previews/hyundai/kona-electric/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_ev_2022",
+      "make": "Hyundai",
+      "match": "hyundai/kona-electric/2023",
+      "url": "https://carimage.dev/images/previews/hyundai/kona-electric/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_ev_2nd_gen",
+      "make": "Hyundai",
+      "match": "hyundai/kona-electric/2023",
+      "url": "https://carimage.dev/images/previews/hyundai/kona-electric/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_ev_non_scc",
+      "make": "Hyundai",
+      "match": "hyundai/kona-electric/2022",
+      "url": "https://carimage.dev/images/previews/hyundai/kona-electric/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_hev",
+      "make": "Hyundai",
+      "match": "hyundai/kona/2020",
+      "url": "https://carimage.dev/images/previews/hyundai/kona/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_kona_non_scc",
+      "make": "Hyundai",
+      "match": "hyundai/kona/2019",
+      "url": "https://carimage.dev/images/previews/hyundai/kona/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_nexo_1st_gen",
+      "make": "Hyundai",
+      "match": "hyundai/nexo/2021",
+      "url": "https://carimage.dev/images/previews/hyundai/nexo/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_palisade",
+      "make": "Hyundai",
+      "match": "hyundai/palisade/2022",
+      "url": "https://carimage.dev/images/previews/hyundai/palisade/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_sonata",
+      "make": "Hyundai",
+      "match": "hyundai/sonata/2023",
+      "url": "https://carimage.dev/images/previews/hyundai/sonata/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_sonata_2024",
+      "make": "Hyundai",
+      "match": "hyundai/sonata/2026",
+      "url": "https://carimage.dev/images/previews/hyundai/sonata/2026/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_sonata_hybrid",
+      "make": "Hyundai",
+      "match": "hyundai/sonata-hybrid/2025",
+      "url": "https://carimage.dev/images/previews/hyundai/sonata-hybrid/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_sonata_lf",
+      "make": "Hyundai",
+      "match": "hyundai/sonata/2019",
+      "url": "https://carimage.dev/images/previews/hyundai/sonata/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_staria_4th_gen",
+      "make": "Hyundai",
+      "match": "hyundai/staria/2023",
+      "url": "https://carimage.dev/images/previews/hyundai/staria/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "hyundai_veloster",
+      "make": "Hyundai",
+      "match": "hyundai/veloster/2020",
+      "url": "https://carimage.dev/images/previews/hyundai/veloster/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "jeep_grand_cherokee",
+      "make": "Jeep",
+      "match": "jeep/grand-cherokee/2018",
+      "url": "https://carimage.dev/images/previews/jeep/grand-cherokee/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "jeep_grand_cherokee_2019",
+      "make": "Jeep",
+      "match": "jeep/grand-cherokee/2021",
+      "url": "https://carimage.dev/images/previews/jeep/grand-cherokee/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_ceed",
+      "make": "Kia",
+      "match": "kia/ceed/2016",
+      "url": "https://carimage.dev/images/previews/kia/ceed/2016/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_ceed_phev",
+      "make": "Kia",
+      "match": "kia/ceed/2016",
+      "url": "https://carimage.dev/images/previews/kia/ceed/2016/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_ceed_phev_2022_non_scc",
+      "make": "Kia",
+      "match": "kia/ceed/2016",
+      "url": "https://carimage.dev/images/previews/kia/ceed/2016/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_forte",
+      "make": "Kia",
+      "match": "kia/forte/2023",
+      "url": "https://carimage.dev/images/previews/kia/forte/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_forte_2019_non_scc",
+      "make": "Kia",
+      "match": "kia/forte/2019",
+      "url": "https://carimage.dev/images/previews/kia/forte/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_k7_2017",
+      "make": "Kia",
+      "match": "kia/cadenza/2017",
+      "url": "https://carimage.dev/images/previews/kia/cadenza/2017/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_k8_hev_1st_gen",
+      "make": "Kia",
+      "match": "kia/cadenza/2020",
+      "url": "https://carimage.dev/images/previews/kia/cadenza/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_optima_g4",
+      "make": "Kia",
+      "match": "kia/optima/2017",
+      "url": "https://carimage.dev/images/previews/kia/optima/2017/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_optima_g4_fl",
+      "make": "Kia",
+      "match": "kia/optima/2020",
+      "url": "https://carimage.dev/images/previews/kia/optima/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_optima_h_g4_fl",
+      "make": "Kia",
+      "match": "kia/optima/2019",
+      "url": "https://carimage.dev/images/previews/kia/optima/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_stinger",
+      "make": "Kia",
+      "match": "kia/stinger/2020",
+      "url": "https://carimage.dev/images/previews/kia/stinger/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "kia_stinger_2022",
+      "make": "Kia",
+      "match": "kia/stinger/2023",
+      "url": "https://carimage.dev/images/previews/kia/stinger/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_cth",
+      "make": "Lexus",
+      "match": "lexus/ct/2017",
+      "url": "https://carimage.dev/images/previews/lexus/ct/2017/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_es",
+      "make": "Lexus",
+      "match": "lexus/es/2019",
+      "url": "https://carimage.dev/images/previews/lexus/es/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_es_tss2",
+      "make": "Lexus",
+      "match": "lexus/es/2025",
+      "url": "https://carimage.dev/images/previews/lexus/es/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_gs_f",
+      "make": "Lexus",
+      "match": "lexus/gs-f/2018",
+      "url": "https://carimage.dev/images/previews/lexus/gs-f/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_is",
+      "make": "Lexus",
+      "match": "lexus/is/2021",
+      "url": "https://carimage.dev/images/previews/lexus/is/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_is_tss2",
+      "make": "Lexus",
+      "match": "lexus/is/2024",
+      "url": "https://carimage.dev/images/previews/lexus/is/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_lc_tss2",
+      "make": "Lexus",
+      "match": "lexus/lc/2017",
+      "url": "https://carimage.dev/images/previews/lexus/lc/2017/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_ls",
+      "make": "Lexus",
+      "match": "lexus/ls/2000",
+      "url": "https://carimage.dev/images/previews/lexus/ls/2000/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_nx",
+      "make": "Lexus",
+      "match": "lexus/nx/2019",
+      "url": "https://carimage.dev/images/previews/lexus/nx/2019/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_nx_tss2",
+      "make": "Lexus",
+      "match": "lexus/nx/2021",
+      "url": "https://carimage.dev/images/previews/lexus/nx/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_rc",
+      "make": "Lexus",
+      "match": "lexus/rc/2020",
+      "url": "https://carimage.dev/images/previews/lexus/rc/2020/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_rc_tss2",
+      "make": "Lexus",
+      "match": "lexus/rc/2023",
+      "url": "https://carimage.dev/images/previews/lexus/rc/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_rx",
+      "make": "Lexus",
+      "match": "lexus/rx/2023",
+      "url": "https://carimage.dev/images/previews/lexus/rx/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "lexus_rx_tss2",
+      "make": "Lexus",
+      "match": "lexus/rx/2023",
+      "url": "https://carimage.dev/images/previews/lexus/rx/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "mazda_cx5_2022",
+      "make": "Mazda",
+      "match": "mazda/cx-5/2025",
+      "url": "https://carimage.dev/images/previews/mazda/cx-5/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "mazda_cx9_2021",
+      "make": "Mazda",
+      "match": "mazda/cx-9/2023",
+      "url": "https://carimage.dev/images/previews/mazda/cx-9/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "nissan_altima",
+      "make": "Nissan",
+      "match": "nissan/altima/2024",
+      "url": "https://carimage.dev/images/previews/nissan/altima/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "nissan_leaf",
+      "make": "Nissan",
+      "match": "nissan/leaf/2023",
+      "url": "https://carimage.dev/images/previews/nissan/leaf/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "nissan_leaf_ic",
+      "make": "Nissan",
+      "match": "nissan/leaf/2023",
+      "url": "https://carimage.dev/images/previews/nissan/leaf/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "nissan_rogue",
+      "make": "Nissan",
+      "match": "nissan/rogue/2021",
+      "url": "https://carimage.dev/images/previews/nissan/rogue/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "nissan_xtrail",
+      "make": "Nissan",
+      "match": "nissan/x-trail/2000",
+      "url": "https://carimage.dev/images/previews/nissan/x-trail/2000/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "porsche_macan_mk1",
+      "make": "Porsche",
+      "match": "porsche/macan/2024",
+      "url": "https://carimage.dev/images/previews/porsche/macan/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ram_1500_5th_gen",
+      "make": "Ram",
+      "match": "ram/1500/2024",
+      "url": "https://carimage.dev/images/previews/ram/1500/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "ram_hd_5th_gen",
+      "make": "Ram",
+      "match": "ram/2500/2024",
+      "url": "https://carimage.dev/images/previews/ram/2500/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "rivian_r1",
+      "make": "Rivian",
+      "match": "rivian/r1s/2025",
+      "url": "https://carimage.dev/images/previews/rivian/r1s/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "seat_ateca_mk1",
+      "make": "CUPRA",
+      "match": "cupra/ateca/2018",
+      "url": "https://carimage.dev/images/previews/cupra/ateca/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_fabia_mk4",
+      "make": "\u0160koda",
+      "match": "skoda/fabia/2023",
+      "url": "https://carimage.dev/images/previews/skoda/fabia/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_kamiq_mk1",
+      "make": "\u0160koda",
+      "match": "skoda/kamiq/2022",
+      "url": "https://carimage.dev/images/previews/skoda/kamiq/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_karoq_mk1",
+      "make": "\u0160koda",
+      "match": "skoda/karoq/2022",
+      "url": "https://carimage.dev/images/previews/skoda/karoq/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_kodiaq_mk1",
+      "make": "\u0160koda",
+      "match": "skoda/kodiaq/2023",
+      "url": "https://carimage.dev/images/previews/skoda/kodiaq/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_octavia_mk3",
+      "make": "\u0160koda",
+      "match": "skoda/octavia/2021",
+      "url": "https://carimage.dev/images/previews/skoda/octavia/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "skoda_superb_mk3",
+      "make": "\u0160koda",
+      "match": "skoda/superb/2025",
+      "url": "https://carimage.dev/images/previews/skoda/superb/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "tesla_model_3",
+      "make": "Tesla",
+      "match": "tesla/model-3/2025",
+      "url": "https://carimage.dev/images/previews/tesla/model-3/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "tesla_model_x",
+      "make": "Tesla",
+      "match": "tesla/model-x/2024",
+      "url": "https://carimage.dev/images/previews/tesla/model-x/2024/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "tesla_model_y",
+      "make": "Tesla",
+      "match": "tesla/model-y/2025",
+      "url": "https://carimage.dev/images/previews/tesla/model-y/2025/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "toyota_alphard_tss2",
+      "make": "Toyota",
+      "match": "toyota/alphard/2021",
+      "url": "https://carimage.dev/images/previews/toyota/alphard/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "toyota_avalon",
+      "make": "Toyota",
+      "match": "toyota/avalon/2018",
+      "url": "https://carimage.dev/images/previews/toyota/avalon/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "toyota_avalon_2019",
+      "make": "Toyota",
+      "match": "toyota/avalon/2021",
+      "url": "https://carimage.dev/images/previews/toyota/avalon/2021/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "toyota_avalon_tss2",
+      "make": "Toyota",
+      "match": "toyota/avalon/2022",
+      "url": "https://carimage.dev/images/previews/toyota/avalon/2022/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "toyota_yaris",
+      "make": "Toyota",
+      "match": "toyota/yaris/2023",
+      "url": "https://carimage.dev/images/previews/toyota/yaris/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "volkswagen_arteon_mk1",
+      "make": "Volkswagen",
+      "match": "volkswagen/arteon/2023",
+      "url": "https://carimage.dev/images/previews/volkswagen/arteon/2023/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "volkswagen_caddy_mk3",
+      "make": "Volkswagen",
+      "match": "volkswagen/caddy/2017",
+      "url": "https://carimage.dev/images/previews/volkswagen/caddy/2017/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "volkswagen_sharan_mk2",
+      "make": "SEAT",
+      "match": "seat/alhambra/2014",
+      "url": "https://carimage.dev/images/previews/seat/alhambra/2014/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "volkswagen_touran_mk2",
+      "make": "Volkswagen",
+      "match": "volkswagen/touran/2018",
+      "url": "https://carimage.dev/images/previews/volkswagen/touran/2018/silver/front-3-4-600.webp"
+    },
+    {
+      "slug": "volkswagen_transporter_t61",
+      "make": "Volkswagen",
+      "match": "volkswagen/california/2026",
+      "url": "https://carimage.dev/images/previews/volkswagen/california/2026/silver/front-3-4-600.webp"
+    }
+  ],
+  "still_missing": [
+    {
+      "slug": "comma_body",
+      "make": "comma",
+      "model": "body",
+      "latest_year": null,
+      "reason": "no_image_sitemap_match"
+    },
+    {
+      "slug": "honda_nbox_2g",
+      "make": "Honda",
+      "model": "N-Box",
+      "latest_year": 2018,
+      "reason": "no_image_sitemap_match"
+    },
+    {
+      "slug": "hyundai_custin_1st_gen",
+      "make": "Hyundai",
+      "model": "Custin",
+      "latest_year": 2023,
+      "reason": "no_image_sitemap_match"
+    },
+    {
+      "slug": "volkswagen_crafter_mk2",
+      "make": "MAN",
+      "model": "eTGE",
+      "latest_year": 2024,
+      "reason": "no_image_sitemap_match"
+    }
+  ]
+}

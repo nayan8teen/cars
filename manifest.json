@@ -1,0 +1,3612 @@
+{
+  "count": 256,
+  "platforms": [
+    {
+      "platform": "ACURA_ADX",
+      "slug": "acura_adx",
+      "make": "Acura",
+      "model": "ADX",
+      "clean_model": "ADX",
+      "brand": "honda",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "ACURA_ILX",
+      "slug": "acura_ilx",
+      "make": "Acura",
+      "model": "ILX",
+      "clean_model": "ILX",
+      "brand": "honda",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "ACURA_MDX_4G",
+      "slug": "acura_mdx_4g",
+      "make": "Acura",
+      "model": "MDX",
+      "clean_model": "MDX",
+      "brand": "honda",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "ACURA_MDX_4G_MMR",
+      "slug": "acura_mdx_4g_mmr",
+      "make": "Acura",
+      "model": "MDX",
+      "clean_model": "MDX",
+      "brand": "honda",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "ACURA_RDX",
+      "slug": "acura_rdx",
+      "make": "Acura",
+      "model": "RDX",
+      "clean_model": "RDX",
+      "brand": "honda",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "ACURA_RDX_3G",
+      "slug": "acura_rdx_3g",
+      "make": "Acura",
+      "model": "RDX",
+      "clean_model": "RDX",
+      "brand": "honda",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "ACURA_RDX_3G_MMR",
+      "slug": "acura_rdx_3g_mmr",
+      "make": "Acura",
+      "model": "RDX",
+      "clean_model": "RDX",
+      "brand": "honda",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "ACURA_TLX_2G",
+      "slug": "acura_tlx_2g",
+      "make": "Acura",
+      "model": "TLX",
+      "clean_model": "TLX",
+      "brand": "honda",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "ACURA_TLX_2G_MMR",
+      "slug": "acura_tlx_2g_mmr",
+      "make": "Acura",
+      "model": "TLX",
+      "clean_model": "TLX",
+      "brand": "honda",
+      "years": [
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "AUDI_A3_MK3",
+      "slug": "audi_a3_mk3",
+      "make": "Audi",
+      "model": "A3",
+      "clean_model": "A3",
+      "brand": "volkswagen",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "AUDI_Q2_MK1",
+      "slug": "audi_q2_mk1",
+      "make": "Audi",
+      "model": "Q2",
+      "clean_model": "Q2",
+      "brand": "volkswagen",
+      "years": [
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "AUDI_Q3_MK2",
+      "slug": "audi_q3_mk2",
+      "make": "Audi",
+      "model": "Q3",
+      "clean_model": "Q3",
+      "brand": "volkswagen",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "AUDI_Q5_MK1",
+      "slug": "audi_q5_mk1",
+      "make": "Audi",
+      "model": "Q5",
+      "clean_model": "Q5",
+      "brand": "volkswagen",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "BUICK_LACROSSE",
+      "slug": "buick_lacrosse",
+      "make": "Buick",
+      "model": "LaCrosse",
+      "clean_model": "LaCrosse",
+      "brand": "gm",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "CADILLAC_ESCALADE",
+      "slug": "cadillac_escalade",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "clean_model": "Escalade",
+      "brand": "gm",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "CADILLAC_ESCALADE_ESV",
+      "slug": "cadillac_escalade_esv",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "clean_model": "Escalade ESV",
+      "brand": "gm",
+      "years": [
+        2016
+      ],
+      "latest_year": 2016
+    },
+    {
+      "platform": "CADILLAC_ESCALADE_ESV_2019",
+      "slug": "cadillac_escalade_esv_2019",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "clean_model": "Escalade ESV",
+      "brand": "gm",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "CADILLAC_XT4",
+      "slug": "cadillac_xt4",
+      "make": "Cadillac",
+      "model": "XT4",
+      "clean_model": "XT4",
+      "brand": "gm",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "CHEVROLET_BOLT_EUV",
+      "slug": "chevrolet_bolt_euv",
+      "make": "Chevrolet",
+      "model": "Bolt EUV",
+      "clean_model": "Bolt EUV",
+      "brand": "gm",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "CHEVROLET_BOLT_NON_ACC",
+      "slug": "chevrolet_bolt_non_acc",
+      "make": "Chevrolet",
+      "model": "Bolt EV Non-ACC",
+      "clean_model": "Bolt EV Non-ACC",
+      "brand": "gm",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "CHEVROLET_BOLT_NON_ACC_1ST_GEN",
+      "slug": "chevrolet_bolt_non_acc_1st_gen",
+      "make": "Chevrolet",
+      "model": "Bolt EV Non-ACC",
+      "clean_model": "Bolt EV Non-ACC",
+      "brand": "gm",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "CHEVROLET_BOLT_NON_ACC_2ND_GEN",
+      "slug": "chevrolet_bolt_non_acc_2nd_gen",
+      "make": "Chevrolet",
+      "model": "Bolt EUV LT Non-ACC",
+      "clean_model": "Bolt EUV LT Non-ACC",
+      "brand": "gm",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "CHEVROLET_EQUINOX",
+      "slug": "chevrolet_equinox",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "clean_model": "Equinox",
+      "brand": "gm",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "CHEVROLET_EQUINOX_NON_ACC_3RD_GEN",
+      "slug": "chevrolet_equinox_non_acc_3rd_gen",
+      "make": "Chevrolet",
+      "model": "Equinox Non-ACC",
+      "clean_model": "Equinox Non-ACC",
+      "brand": "gm",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "CHEVROLET_MALIBU_NON_ACC_9TH_GEN",
+      "slug": "chevrolet_malibu_non_acc_9th_gen",
+      "make": "Chevrolet",
+      "model": "Malibu Non-ACC",
+      "clean_model": "Malibu Non-ACC",
+      "brand": "gm",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "CHEVROLET_SILVERADO",
+      "slug": "chevrolet_silverado",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "clean_model": "Silverado 1500",
+      "brand": "gm",
+      "years": [
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "CHEVROLET_TRAILBLAZER",
+      "slug": "chevrolet_trailblazer",
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "clean_model": "Trailblazer",
+      "brand": "gm",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "CHEVROLET_TRAVERSE",
+      "slug": "chevrolet_traverse",
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "clean_model": "Traverse",
+      "brand": "gm",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "CHEVROLET_VOLT",
+      "slug": "chevrolet_volt",
+      "make": "Chevrolet",
+      "model": "Volt",
+      "clean_model": "Volt",
+      "brand": "gm",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "CHEVROLET_VOLT_2019",
+      "slug": "chevrolet_volt_2019",
+      "make": "Chevrolet",
+      "model": "Volt",
+      "clean_model": "Volt",
+      "brand": "gm",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "CHRYSLER_PACIFICA_2018",
+      "slug": "chrysler_pacifica_2018",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "clean_model": "Pacifica",
+      "brand": "chrysler",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "CHRYSLER_PACIFICA_2018_HYBRID",
+      "slug": "chrysler_pacifica_2018_hybrid",
+      "make": "Chrysler",
+      "model": "Pacifica Hybrid",
+      "clean_model": "Pacifica Hybrid",
+      "brand": "chrysler",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "CHRYSLER_PACIFICA_2019_HYBRID",
+      "slug": "chrysler_pacifica_2019_hybrid",
+      "make": "Chrysler",
+      "model": "Pacifica Hybrid",
+      "clean_model": "Pacifica Hybrid",
+      "brand": "chrysler",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "CHRYSLER_PACIFICA_2020",
+      "slug": "chrysler_pacifica_2020",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "clean_model": "Pacifica",
+      "brand": "chrysler",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "COMMA_BODY",
+      "slug": "comma_body",
+      "make": "comma",
+      "model": "body",
+      "clean_model": "body",
+      "brand": "body",
+      "years": [],
+      "latest_year": null
+    },
+    {
+      "platform": "CUPRA_BORN_MK1",
+      "slug": "cupra_born_mk1",
+      "make": "CUPRA",
+      "model": "Born",
+      "clean_model": "Born",
+      "brand": "volkswagen",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "DODGE_DURANGO",
+      "slug": "dodge_durango",
+      "make": "Dodge",
+      "model": "Durango",
+      "clean_model": "Durango",
+      "brand": "chrysler",
+      "years": [
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "FORD_BRONCO_SPORT_MK1",
+      "slug": "ford_bronco_sport_mk1",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "clean_model": "Bronco Sport",
+      "brand": "ford",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_ESCAPE_MK4",
+      "slug": "ford_escape_mk4",
+      "make": "Ford",
+      "model": "Escape",
+      "clean_model": "Escape",
+      "brand": "ford",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "FORD_ESCAPE_MK4_5",
+      "slug": "ford_escape_mk4_5",
+      "make": "Ford",
+      "model": "Escape",
+      "clean_model": "Escape",
+      "brand": "ford",
+      "years": [
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_EXPEDITION_MK4",
+      "slug": "ford_expedition_mk4",
+      "make": "Ford",
+      "model": "Expedition",
+      "clean_model": "Expedition",
+      "brand": "ford",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_EXPLORER_MK6",
+      "slug": "ford_explorer_mk6",
+      "make": "Ford",
+      "model": "Explorer",
+      "clean_model": "Explorer",
+      "brand": "ford",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_FOCUS_MK4",
+      "slug": "ford_focus_mk4",
+      "make": "Ford",
+      "model": "Focus",
+      "clean_model": "Focus",
+      "brand": "ford",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "FORD_F_150_LIGHTNING_MK1",
+      "slug": "ford_f_150_lightning_mk1",
+      "make": "Ford",
+      "model": "F-150 Lightning",
+      "clean_model": "F-150 Lightning",
+      "brand": "ford",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "FORD_F_150_MK14",
+      "slug": "ford_f_150_mk14",
+      "make": "Ford",
+      "model": "F-150",
+      "clean_model": "F-150",
+      "brand": "ford",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "FORD_MAVERICK_MK1",
+      "slug": "ford_maverick_mk1",
+      "make": "Ford",
+      "model": "Maverick",
+      "clean_model": "Maverick",
+      "brand": "ford",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_MUSTANG_MACH_E_MK1",
+      "slug": "ford_mustang_mach_e_mk1",
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "clean_model": "Mustang Mach-E",
+      "brand": "ford",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "FORD_RANGER_MK2",
+      "slug": "ford_ranger_mk2",
+      "make": "Ford",
+      "model": "Ranger",
+      "clean_model": "Ranger",
+      "brand": "ford",
+      "years": [
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "GENESIS_G70",
+      "slug": "genesis_g70",
+      "make": "Genesis",
+      "model": "G70",
+      "clean_model": "G70",
+      "brand": "hyundai",
+      "years": [
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "GENESIS_G70_2020",
+      "slug": "genesis_g70_2020",
+      "make": "Genesis",
+      "model": "G70",
+      "clean_model": "G70",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "GENESIS_G80",
+      "slug": "genesis_g80",
+      "make": "Genesis",
+      "model": "G80",
+      "clean_model": "G80",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "GENESIS_G80_2ND_GEN_FL",
+      "slug": "genesis_g80_2nd_gen_fl",
+      "make": "Genesis",
+      "model": "G80 (2.5T Advanced Trim, with HDA II)",
+      "clean_model": "G80",
+      "brand": "hyundai",
+      "years": [
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "GENESIS_G90",
+      "slug": "genesis_g90",
+      "make": "Genesis",
+      "model": "G90",
+      "clean_model": "G90",
+      "brand": "hyundai",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "GENESIS_GV60_EV_1ST_GEN",
+      "slug": "genesis_gv60_ev_1st_gen",
+      "make": "Genesis",
+      "model": "GV60 (Advanced Trim)",
+      "clean_model": "GV60",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "GENESIS_GV70_1ST_GEN",
+      "slug": "genesis_gv70_1st_gen",
+      "make": "Genesis",
+      "model": "GV70 (2.5T Trim, without HDA II)",
+      "clean_model": "GV70",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "GENESIS_GV70_ELECTRIFIED_1ST_GEN",
+      "slug": "genesis_gv70_electrified_1st_gen",
+      "make": "Genesis",
+      "model": "GV70 Electrified (Australia Only)",
+      "clean_model": "GV70 Electrified",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "GENESIS_GV70_ELECTRIFIED_2ND_GEN",
+      "slug": "genesis_gv70_electrified_2nd_gen",
+      "make": "Genesis",
+      "model": "GV70 Electrified",
+      "clean_model": "GV70 Electrified",
+      "brand": "hyundai",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "GENESIS_GV80",
+      "slug": "genesis_gv80",
+      "make": "Genesis",
+      "model": "GV80",
+      "clean_model": "GV80",
+      "brand": "hyundai",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "GENESIS_GV80_2025",
+      "slug": "genesis_gv80_2025",
+      "make": "Genesis",
+      "model": "GV80 (3.5T Prestige Trim, with HDA II & LFA2)",
+      "clean_model": "GV80",
+      "brand": "hyundai",
+      "years": [
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "GMC_ACADIA",
+      "slug": "gmc_acadia",
+      "make": "GMC",
+      "model": "Acadia",
+      "clean_model": "Acadia",
+      "brand": "gm",
+      "years": [
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "HONDA_ACCORD",
+      "slug": "honda_accord",
+      "make": "Honda",
+      "model": "Accord",
+      "clean_model": "Accord",
+      "brand": "honda",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HONDA_ACCORD_11G",
+      "slug": "honda_accord_11g",
+      "make": "Honda",
+      "model": "Accord",
+      "clean_model": "Accord",
+      "brand": "honda",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_CITY_7G",
+      "slug": "honda_city_7g",
+      "make": "Honda",
+      "model": "City (Brazil only)",
+      "clean_model": "City",
+      "brand": "honda",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "HONDA_CIVIC",
+      "slug": "honda_civic",
+      "make": "Honda",
+      "model": "Civic",
+      "clean_model": "Civic",
+      "brand": "honda",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "HONDA_CIVIC_2022",
+      "slug": "honda_civic_2022",
+      "make": "Honda",
+      "model": "Civic",
+      "clean_model": "Civic",
+      "brand": "honda",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_CIVIC_BOSCH",
+      "slug": "honda_civic_bosch",
+      "make": "Honda",
+      "model": "Civic",
+      "clean_model": "Civic",
+      "brand": "honda",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HONDA_CLARITY",
+      "slug": "honda_clarity",
+      "make": "Honda",
+      "model": "Clarity",
+      "clean_model": "Clarity",
+      "brand": "honda",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HONDA_CRV",
+      "slug": "honda_crv",
+      "make": "Honda",
+      "model": "CR-V",
+      "clean_model": "CR-V",
+      "brand": "honda",
+      "years": [
+        2015,
+        2016
+      ],
+      "latest_year": 2016
+    },
+    {
+      "platform": "HONDA_CRV_5G",
+      "slug": "honda_crv_5g",
+      "make": "Honda",
+      "model": "CR-V",
+      "clean_model": "CR-V",
+      "brand": "honda",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HONDA_CRV_6G",
+      "slug": "honda_crv_6g",
+      "make": "Honda",
+      "model": "CR-V",
+      "clean_model": "CR-V",
+      "brand": "honda",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "latest_year": 2027
+    },
+    {
+      "platform": "HONDA_CRV_HYBRID",
+      "slug": "honda_crv_hybrid",
+      "make": "Honda",
+      "model": "CR-V Hybrid",
+      "clean_model": "CR-V Hybrid",
+      "brand": "honda",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HONDA_E",
+      "slug": "honda_e",
+      "make": "Honda",
+      "model": "e",
+      "clean_model": "e",
+      "brand": "honda",
+      "years": [
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HONDA_FIT",
+      "slug": "honda_fit",
+      "make": "Honda",
+      "model": "Fit",
+      "clean_model": "Fit",
+      "brand": "honda",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HONDA_FREED",
+      "slug": "honda_freed",
+      "make": "Honda",
+      "model": "Freed",
+      "clean_model": "Freed",
+      "brand": "honda",
+      "years": [
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HONDA_HRV",
+      "slug": "honda_hrv",
+      "make": "Honda",
+      "model": "HR-V",
+      "clean_model": "HR-V",
+      "brand": "honda",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HONDA_HRV_3G",
+      "slug": "honda_hrv_3g",
+      "make": "Honda",
+      "model": "HR-V",
+      "clean_model": "HR-V",
+      "brand": "honda",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "latest_year": 2027
+    },
+    {
+      "platform": "HONDA_INSIGHT",
+      "slug": "honda_insight",
+      "make": "Honda",
+      "model": "Insight",
+      "clean_model": "Insight",
+      "brand": "honda",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HONDA_NBOX_2G",
+      "slug": "honda_nbox_2g",
+      "make": "Honda",
+      "model": "N-Box",
+      "clean_model": "N-Box",
+      "brand": "honda",
+      "years": [
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "HONDA_ODYSSEY",
+      "slug": "honda_odyssey",
+      "make": "Honda",
+      "model": "Odyssey",
+      "clean_model": "Odyssey",
+      "brand": "honda",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HONDA_ODYSSEY_5G_MMR",
+      "slug": "honda_odyssey_5g_mmr",
+      "make": "Honda",
+      "model": "Odyssey",
+      "clean_model": "Odyssey",
+      "brand": "honda",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_ODYSSEY_TWN",
+      "slug": "honda_odyssey_twn",
+      "make": "Honda",
+      "model": "Odyssey (Singapore)",
+      "clean_model": "Odyssey",
+      "brand": "honda",
+      "years": [
+        2018,
+        2019,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HONDA_PASSPORT_4G",
+      "slug": "honda_passport_4g",
+      "make": "Honda",
+      "model": "Passport",
+      "clean_model": "Passport",
+      "brand": "honda",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_PILOT",
+      "slug": "honda_pilot",
+      "make": "Honda",
+      "model": "Passport",
+      "clean_model": "Passport",
+      "brand": "honda",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "HONDA_PILOT_4G",
+      "slug": "honda_pilot_4g",
+      "make": "Honda",
+      "model": "Pilot",
+      "clean_model": "Pilot",
+      "brand": "honda",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "HONDA_PILOT_4G_MMR",
+      "slug": "honda_pilot_4g_mmr",
+      "make": "Honda",
+      "model": "Pilot",
+      "clean_model": "Pilot",
+      "brand": "honda",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_PRELUDE_6G",
+      "slug": "honda_prelude_6g",
+      "make": "Honda",
+      "model": "Prelude",
+      "clean_model": "Prelude",
+      "brand": "honda",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HONDA_RIDGELINE",
+      "slug": "honda_ridgeline",
+      "make": "Honda",
+      "model": "Ridgeline",
+      "clean_model": "Ridgeline",
+      "brand": "honda",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_AZERA_6TH_GEN",
+      "slug": "hyundai_azera_6th_gen",
+      "make": "Hyundai",
+      "model": "Azera",
+      "clean_model": "Azera",
+      "brand": "hyundai",
+      "years": [
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HYUNDAI_AZERA_HEV_6TH_GEN",
+      "slug": "hyundai_azera_hev_6th_gen",
+      "make": "Hyundai",
+      "model": "Azera Hybrid",
+      "clean_model": "Azera Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_AZERA_HEV_7TH_GEN",
+      "slug": "hyundai_azera_hev_7th_gen",
+      "make": "Hyundai",
+      "model": "AZERA Hybrid (with HDA II & LFA2)",
+      "clean_model": "AZERA Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "HYUNDAI_CUSTIN_1ST_GEN",
+      "slug": "hyundai_custin_1st_gen",
+      "make": "Hyundai",
+      "model": "Custin",
+      "clean_model": "Custin",
+      "brand": "hyundai",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_ELANTRA",
+      "slug": "hyundai_elantra",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "clean_model": "Elantra",
+      "brand": "hyundai",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_ELANTRA_2021",
+      "slug": "hyundai_elantra_2021",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "clean_model": "Elantra",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_ELANTRA_2022_NON_SCC",
+      "slug": "hyundai_elantra_2022_non_scc",
+      "make": "Hyundai",
+      "model": "Elantra Non-SCC",
+      "clean_model": "Elantra Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HYUNDAI_ELANTRA_GT_I30",
+      "slug": "hyundai_elantra_gt_i30",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "clean_model": "Elantra GT",
+      "brand": "hyundai",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_ELANTRA_HEV_2021",
+      "slug": "hyundai_elantra_hev_2021",
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "clean_model": "Elantra Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_GENESIS",
+      "slug": "hyundai_genesis",
+      "make": "Genesis",
+      "model": "G80",
+      "clean_model": "G80",
+      "brand": "hyundai",
+      "years": [
+        2015,
+        2016,
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "HYUNDAI_IONIQ",
+      "slug": "hyundai_ioniq",
+      "make": "Hyundai",
+      "model": "Ioniq Hybrid",
+      "clean_model": "Ioniq Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_5",
+      "slug": "hyundai_ioniq_5",
+      "make": "Hyundai",
+      "model": "Ioniq 5 (Southeast Asia and Europe only)",
+      "clean_model": "Ioniq 5",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_5_PE",
+      "slug": "hyundai_ioniq_5_pe",
+      "make": "Hyundai",
+      "model": "Ioniq 5 PE (with HDA II & LFA2)",
+      "clean_model": "Ioniq 5 PE",
+      "brand": "hyundai",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_6",
+      "slug": "hyundai_ioniq_6",
+      "make": "Hyundai",
+      "model": "Ioniq 6 (with HDA II)",
+      "clean_model": "Ioniq 6",
+      "brand": "hyundai",
+      "years": [
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_9",
+      "slug": "hyundai_ioniq_9",
+      "make": "Hyundai",
+      "model": "Ioniq 9 (with HDA II & LFA2)",
+      "clean_model": "Ioniq 9",
+      "brand": "hyundai",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_EV_2020",
+      "slug": "hyundai_ioniq_ev_2020",
+      "make": "Hyundai",
+      "model": "Ioniq Electric",
+      "clean_model": "Ioniq Electric",
+      "brand": "hyundai",
+      "years": [
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_EV_LTD",
+      "slug": "hyundai_ioniq_ev_ltd",
+      "make": "Hyundai",
+      "model": "Ioniq Electric",
+      "clean_model": "Ioniq Electric",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_HEV_2022",
+      "slug": "hyundai_ioniq_hev_2022",
+      "make": "Hyundai",
+      "model": "Ioniq Hybrid",
+      "clean_model": "Ioniq Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_PHEV",
+      "slug": "hyundai_ioniq_phev",
+      "make": "Hyundai",
+      "model": "Ioniq Plug-in Hybrid",
+      "clean_model": "Ioniq Plug-in Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HYUNDAI_IONIQ_PHEV_2019",
+      "slug": "hyundai_ioniq_phev_2019",
+      "make": "Hyundai",
+      "model": "Ioniq Plug-in Hybrid",
+      "clean_model": "Ioniq Plug-in Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_KONA",
+      "slug": "hyundai_kona",
+      "make": "Hyundai",
+      "model": "Kona",
+      "clean_model": "Kona",
+      "brand": "hyundai",
+      "years": [
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_KONA_2022",
+      "slug": "hyundai_kona_2022",
+      "make": "Hyundai",
+      "model": "Kona",
+      "clean_model": "Kona",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_KONA_2ND_GEN",
+      "slug": "hyundai_kona_2nd_gen",
+      "make": "Hyundai",
+      "model": "Kona (without HDA II)",
+      "clean_model": "Kona",
+      "brand": "hyundai",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_KONA_EV",
+      "slug": "hyundai_kona_ev",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "clean_model": "Kona Electric",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HYUNDAI_KONA_EV_2022",
+      "slug": "hyundai_kona_ev_2022",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "clean_model": "Kona Electric",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_KONA_EV_2ND_GEN",
+      "slug": "hyundai_kona_ev_2nd_gen",
+      "make": "Hyundai",
+      "model": "Kona Electric (with HDA II, Korea only)",
+      "clean_model": "Kona Electric",
+      "brand": "hyundai",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_KONA_EV_NON_SCC",
+      "slug": "hyundai_kona_ev_non_scc",
+      "make": "Hyundai",
+      "model": "Kona Electric Non-SCC",
+      "clean_model": "Kona Electric Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_KONA_HEV",
+      "slug": "hyundai_kona_hev",
+      "make": "Hyundai",
+      "model": "Kona Hybrid",
+      "clean_model": "Kona Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_KONA_NON_SCC",
+      "slug": "hyundai_kona_non_scc",
+      "make": "Hyundai",
+      "model": "Kona Non-SCC",
+      "clean_model": "Kona Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_NEXO_1ST_GEN",
+      "slug": "hyundai_nexo_1st_gen",
+      "make": "Hyundai",
+      "model": "Nexo",
+      "clean_model": "Nexo",
+      "brand": "hyundai",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HYUNDAI_PALISADE",
+      "slug": "hyundai_palisade",
+      "make": "Hyundai",
+      "model": "Palisade",
+      "clean_model": "Palisade",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "HYUNDAI_SANTA_CRUZ_1ST_GEN",
+      "slug": "hyundai_santa_cruz_1st_gen",
+      "make": "Hyundai",
+      "model": "Santa Cruz",
+      "clean_model": "Santa Cruz",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "HYUNDAI_SANTA_FE",
+      "slug": "hyundai_santa_fe",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "clean_model": "Santa Fe",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_SANTA_FE_2022",
+      "slug": "hyundai_santa_fe_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "clean_model": "Santa Fe",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_SANTA_FE_HEV_2022",
+      "slug": "hyundai_santa_fe_hev_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "clean_model": "Santa Fe Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_SANTA_FE_HEV_5TH_GEN",
+      "slug": "hyundai_santa_fe_hev_5th_gen",
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid (with HDA II & LFA2)",
+      "clean_model": "Santa Fe Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_SANTA_FE_PHEV_2022",
+      "slug": "hyundai_santa_fe_phev_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe Plug-in Hybrid",
+      "clean_model": "Santa Fe Plug-in Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_SONATA",
+      "slug": "hyundai_sonata",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "clean_model": "Sonata",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_SONATA_2024",
+      "slug": "hyundai_sonata_2024",
+      "make": "Hyundai",
+      "model": "Sonata (without HDA II)",
+      "clean_model": "Sonata",
+      "brand": "hyundai",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_SONATA_HYBRID",
+      "slug": "hyundai_sonata_hybrid",
+      "make": "Hyundai",
+      "model": "Sonata Hybrid",
+      "clean_model": "Sonata Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_SONATA_LF",
+      "slug": "hyundai_sonata_lf",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "clean_model": "Sonata",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "HYUNDAI_STARIA_4TH_GEN",
+      "slug": "hyundai_staria_4th_gen",
+      "make": "Hyundai",
+      "model": "Staria",
+      "clean_model": "Staria",
+      "brand": "hyundai",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "HYUNDAI_TUCSON",
+      "slug": "hyundai_tucson",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "clean_model": "Tucson",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "HYUNDAI_TUCSON_4TH_GEN",
+      "slug": "hyundai_tucson_4th_gen",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "clean_model": "Tucson",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "HYUNDAI_VELOSTER",
+      "slug": "hyundai_veloster",
+      "make": "Hyundai",
+      "model": "Veloster",
+      "clean_model": "Veloster",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "HYUNDAI_VENUE_2021_NON_SCC",
+      "slug": "hyundai_venue_2021_non_scc",
+      "make": "Hyundai",
+      "model": "Venue Non-SCC",
+      "clean_model": "Venue Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "JEEP_GRAND_CHEROKEE",
+      "slug": "jeep_grand_cherokee",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "clean_model": "Grand Cherokee",
+      "brand": "chrysler",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "JEEP_GRAND_CHEROKEE_2019",
+      "slug": "jeep_grand_cherokee_2019",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "clean_model": "Grand Cherokee",
+      "brand": "chrysler",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "KIA_CARNIVAL_4TH_GEN",
+      "slug": "kia_carnival_4th_gen",
+      "make": "Kia",
+      "model": "Carnival",
+      "clean_model": "Carnival",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_CEED",
+      "slug": "kia_ceed",
+      "make": "Kia",
+      "model": "Ceed",
+      "clean_model": "Ceed",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "KIA_CEED_PHEV",
+      "slug": "kia_ceed_phev",
+      "make": "Kia",
+      "model": "Ceed Plug-in Hybrid",
+      "clean_model": "Ceed Plug-in Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "KIA_CEED_PHEV_2022_NON_SCC",
+      "slug": "kia_ceed_phev_2022_non_scc",
+      "make": "Kia",
+      "model": "Ceed Plug-in Hybrid Non-SCC",
+      "clean_model": "Ceed Plug-in Hybrid Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "KIA_EV6",
+      "slug": "kia_ev6",
+      "make": "Kia",
+      "model": "EV6 (Southeast Asia only)",
+      "clean_model": "EV6",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "KIA_EV6_2025",
+      "slug": "kia_ev6_2025",
+      "make": "Kia",
+      "model": "EV6 (with HDA I)",
+      "clean_model": "EV6",
+      "brand": "hyundai",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_EV9",
+      "slug": "kia_ev9",
+      "make": "Kia",
+      "model": "EV9",
+      "clean_model": "EV9",
+      "brand": "hyundai",
+      "years": [
+        2025,
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_FORTE",
+      "slug": "kia_forte",
+      "make": "Kia",
+      "model": "Forte",
+      "clean_model": "Forte",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "KIA_FORTE_2019_NON_SCC",
+      "slug": "kia_forte_2019_non_scc",
+      "make": "Kia",
+      "model": "Forte Non-SCC",
+      "clean_model": "Forte Non-SCC",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "KIA_K5_2021",
+      "slug": "kia_k5_2021",
+      "make": "Kia",
+      "model": "K5",
+      "clean_model": "K5",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "KIA_K5_HEV_2020",
+      "slug": "kia_k5_hev_2020",
+      "make": "Kia",
+      "model": "K5 Hybrid",
+      "clean_model": "K5 Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "KIA_K7_2017",
+      "slug": "kia_k7_2017",
+      "make": "Kia",
+      "model": "K7",
+      "clean_model": "K7",
+      "brand": "hyundai",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "KIA_K8_HEV_1ST_GEN",
+      "slug": "kia_k8_hev_1st_gen",
+      "make": "Kia",
+      "model": "K8 Hybrid (with HDA II)",
+      "clean_model": "K8 Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "KIA_NIRO_EV",
+      "slug": "kia_niro_ev",
+      "make": "Kia",
+      "model": "Niro EV",
+      "clean_model": "Niro EV",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "KIA_NIRO_EV_2ND_GEN",
+      "slug": "kia_niro_ev_2nd_gen",
+      "make": "Kia",
+      "model": "Niro EV (with HDA II)",
+      "clean_model": "Niro EV",
+      "brand": "hyundai",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "KIA_NIRO_HEV_2021",
+      "slug": "kia_niro_hev_2021",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "clean_model": "Niro Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "KIA_NIRO_HEV_2ND_GEN",
+      "slug": "kia_niro_hev_2nd_gen",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "clean_model": "Niro Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "KIA_NIRO_PHEV",
+      "slug": "kia_niro_phev",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "clean_model": "Niro Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "KIA_NIRO_PHEV_2022",
+      "slug": "kia_niro_phev_2022",
+      "make": "Kia",
+      "model": "Niro Plug-in Hybrid",
+      "clean_model": "Niro Plug-in Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "KIA_OPTIMA_G4",
+      "slug": "kia_optima_g4",
+      "make": "Kia",
+      "model": "Optima",
+      "clean_model": "Optima",
+      "brand": "hyundai",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "KIA_OPTIMA_G4_FL",
+      "slug": "kia_optima_g4_fl",
+      "make": "Kia",
+      "model": "Optima",
+      "clean_model": "Optima",
+      "brand": "hyundai",
+      "years": [
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "KIA_OPTIMA_H_G4_FL",
+      "slug": "kia_optima_h_g4_fl",
+      "make": "Kia",
+      "model": "Optima Hybrid",
+      "clean_model": "Optima Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "KIA_SELTOS",
+      "slug": "kia_seltos",
+      "make": "Kia",
+      "model": "Seltos",
+      "clean_model": "Seltos",
+      "brand": "hyundai",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "KIA_SORENTO",
+      "slug": "kia_sorento",
+      "make": "Kia",
+      "model": "Sorento",
+      "clean_model": "Sorento",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "KIA_SORENTO_4TH_GEN",
+      "slug": "kia_sorento_4th_gen",
+      "make": "Kia",
+      "model": "Sorento",
+      "clean_model": "Sorento",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "KIA_SORENTO_HEV_4TH_GEN",
+      "slug": "kia_sorento_hev_4th_gen",
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "clean_model": "Sorento Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "KIA_SORENTO_HEV_4TH_GEN_LFA2",
+      "slug": "kia_sorento_hev_4th_gen_lfa2",
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "clean_model": "Sorento Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_SPORTAGE_2026",
+      "slug": "kia_sportage_2026",
+      "make": "Kia",
+      "model": "Sportage (without HDA II)",
+      "clean_model": "Sportage",
+      "brand": "hyundai",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_SPORTAGE_5TH_GEN",
+      "slug": "kia_sportage_5th_gen",
+      "make": "Kia",
+      "model": "Sportage",
+      "clean_model": "Sportage",
+      "brand": "hyundai",
+      "years": [
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "KIA_SPORTAGE_HEV_2026",
+      "slug": "kia_sportage_hev_2026",
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "clean_model": "Sportage Hybrid",
+      "brand": "hyundai",
+      "years": [
+        2026
+      ],
+      "latest_year": 2026
+    },
+    {
+      "platform": "KIA_STINGER",
+      "slug": "kia_stinger",
+      "make": "Kia",
+      "model": "Stinger",
+      "clean_model": "Stinger",
+      "brand": "hyundai",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "KIA_STINGER_2022",
+      "slug": "kia_stinger_2022",
+      "make": "Kia",
+      "model": "Stinger",
+      "clean_model": "Stinger",
+      "brand": "hyundai",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "LEXUS_CTH",
+      "slug": "lexus_cth",
+      "make": "Lexus",
+      "model": "CT Hybrid",
+      "clean_model": "CT Hybrid",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "LEXUS_ES",
+      "slug": "lexus_es",
+      "make": "Lexus",
+      "model": "ES",
+      "clean_model": "ES",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "LEXUS_ES_TSS2",
+      "slug": "lexus_es_tss2",
+      "make": "Lexus",
+      "model": "ES",
+      "clean_model": "ES",
+      "brand": "toyota",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "LEXUS_GS_F",
+      "slug": "lexus_gs_f",
+      "make": "Lexus",
+      "model": "GS F",
+      "clean_model": "GS F",
+      "brand": "toyota",
+      "years": [
+        2016
+      ],
+      "latest_year": 2016
+    },
+    {
+      "platform": "LEXUS_IS",
+      "slug": "lexus_is",
+      "make": "Lexus",
+      "model": "IS",
+      "clean_model": "IS",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "LEXUS_IS_TSS2",
+      "slug": "lexus_is_tss2",
+      "make": "Lexus",
+      "model": "IS",
+      "clean_model": "IS",
+      "brand": "toyota",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "LEXUS_LC_TSS2",
+      "slug": "lexus_lc_tss2",
+      "make": "Lexus",
+      "model": "LC",
+      "clean_model": "LC",
+      "brand": "toyota",
+      "years": [
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "LEXUS_LS",
+      "slug": "lexus_ls",
+      "make": "Lexus",
+      "model": "LS",
+      "clean_model": "LS",
+      "brand": "toyota",
+      "years": [
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "LEXUS_NX",
+      "slug": "lexus_nx",
+      "make": "Lexus",
+      "model": "NX",
+      "clean_model": "NX",
+      "brand": "toyota",
+      "years": [
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "LEXUS_NX_TSS2",
+      "slug": "lexus_nx_tss2",
+      "make": "Lexus",
+      "model": "NX",
+      "clean_model": "NX",
+      "brand": "toyota",
+      "years": [
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "LEXUS_RC",
+      "slug": "lexus_rc",
+      "make": "Lexus",
+      "model": "RC",
+      "clean_model": "RC",
+      "brand": "toyota",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "LEXUS_RC_TSS2",
+      "slug": "lexus_rc_tss2",
+      "make": "Lexus",
+      "model": "RC",
+      "clean_model": "RC",
+      "brand": "toyota",
+      "years": [
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "LEXUS_RX",
+      "slug": "lexus_rx",
+      "make": "Lexus",
+      "model": "RX",
+      "clean_model": "RX",
+      "brand": "toyota",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "LEXUS_RX_TSS2",
+      "slug": "lexus_rx_tss2",
+      "make": "Lexus",
+      "model": "RX",
+      "clean_model": "RX",
+      "brand": "toyota",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "MAZDA_CX5_2022",
+      "slug": "mazda_cx5_2022",
+      "make": "Mazda",
+      "model": "CX-5",
+      "clean_model": "CX-5",
+      "brand": "mazda",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "MAZDA_CX9_2021",
+      "slug": "mazda_cx9_2021",
+      "make": "Mazda",
+      "model": "CX-9",
+      "clean_model": "CX-9",
+      "brand": "mazda",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "NISSAN_ALTIMA",
+      "slug": "nissan_altima",
+      "make": "Nissan",
+      "model": "Altima",
+      "clean_model": "Altima",
+      "brand": "nissan",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "NISSAN_LEAF",
+      "slug": "nissan_leaf",
+      "make": "Nissan",
+      "model": "Leaf",
+      "clean_model": "Leaf",
+      "brand": "nissan",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "NISSAN_LEAF_IC",
+      "slug": "nissan_leaf_ic",
+      "make": "Nissan",
+      "model": "Leaf IC",
+      "clean_model": "Leaf IC",
+      "brand": "nissan",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "NISSAN_ROGUE",
+      "slug": "nissan_rogue",
+      "make": "Nissan",
+      "model": "Rogue",
+      "clean_model": "Rogue",
+      "brand": "nissan",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "NISSAN_XTRAIL",
+      "slug": "nissan_xtrail",
+      "make": "Nissan",
+      "model": "X-Trail",
+      "clean_model": "X-Trail",
+      "brand": "nissan",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "PORSCHE_MACAN_MK1",
+      "slug": "porsche_macan_mk1",
+      "make": "Porsche",
+      "model": "Macan",
+      "clean_model": "Macan",
+      "brand": "volkswagen",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "RAM_1500_5TH_GEN",
+      "slug": "ram_1500_5th_gen",
+      "make": "Ram",
+      "model": "1500",
+      "clean_model": "1500",
+      "brand": "chrysler",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "RAM_HD_5TH_GEN",
+      "slug": "ram_hd_5th_gen",
+      "make": "Ram",
+      "model": "2500",
+      "clean_model": "2500",
+      "brand": "chrysler",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "RIVIAN_R1",
+      "slug": "rivian_r1",
+      "make": "Rivian",
+      "model": "R1S",
+      "clean_model": "R1S",
+      "brand": "rivian",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "SEAT_ATECA_MK1",
+      "slug": "seat_ateca_mk1",
+      "make": "CUPRA",
+      "model": "Ateca",
+      "clean_model": "Ateca",
+      "brand": "volkswagen",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SKODA_FABIA_MK4",
+      "slug": "skoda_fabia_mk4",
+      "make": "\u0160koda",
+      "model": "Fabia",
+      "clean_model": "Fabia",
+      "brand": "volkswagen",
+      "years": [
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SKODA_KAMIQ_MK1",
+      "slug": "skoda_kamiq_mk1",
+      "make": "\u0160koda",
+      "model": "Kamiq",
+      "clean_model": "Kamiq",
+      "brand": "volkswagen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SKODA_KAROQ_MK1",
+      "slug": "skoda_karoq_mk1",
+      "make": "\u0160koda",
+      "model": "Karoq",
+      "clean_model": "Karoq",
+      "brand": "volkswagen",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SKODA_KODIAQ_MK1",
+      "slug": "skoda_kodiaq_mk1",
+      "make": "\u0160koda",
+      "model": "Kodiaq",
+      "clean_model": "Kodiaq",
+      "brand": "volkswagen",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SKODA_OCTAVIA_MK3",
+      "slug": "skoda_octavia_mk3",
+      "make": "\u0160koda",
+      "model": "Octavia",
+      "clean_model": "Octavia",
+      "brand": "volkswagen",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "SKODA_SUPERB_MK3",
+      "slug": "skoda_superb_mk3",
+      "make": "\u0160koda",
+      "model": "Superb",
+      "clean_model": "Superb",
+      "brand": "volkswagen",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "SUBARU_ASCENT",
+      "slug": "subaru_ascent",
+      "make": "Subaru",
+      "model": "Ascent",
+      "clean_model": "Ascent",
+      "brand": "subaru",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "SUBARU_FORESTER",
+      "slug": "subaru_forester",
+      "make": "Subaru",
+      "model": "Forester",
+      "clean_model": "Forester",
+      "brand": "subaru",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "SUBARU_FORESTER_PREGLOBAL",
+      "slug": "subaru_forester_preglobal",
+      "make": "Subaru",
+      "model": "Forester",
+      "clean_model": "Forester",
+      "brand": "subaru",
+      "years": [
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "SUBARU_IMPREZA",
+      "slug": "subaru_impreza",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "clean_model": "Crosstrek",
+      "brand": "subaru",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "SUBARU_IMPREZA_2020",
+      "slug": "subaru_impreza_2020",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "clean_model": "Crosstrek",
+      "brand": "subaru",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "SUBARU_LEGACY",
+      "slug": "subaru_legacy",
+      "make": "Subaru",
+      "model": "Legacy",
+      "clean_model": "Legacy",
+      "brand": "subaru",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "SUBARU_LEGACY_PREGLOBAL",
+      "slug": "subaru_legacy_preglobal",
+      "make": "Subaru",
+      "model": "Legacy",
+      "clean_model": "Legacy",
+      "brand": "subaru",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "SUBARU_OUTBACK",
+      "slug": "subaru_outback",
+      "make": "Subaru",
+      "model": "Outback",
+      "clean_model": "Outback",
+      "brand": "subaru",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "SUBARU_OUTBACK_PREGLOBAL",
+      "slug": "subaru_outback_preglobal",
+      "make": "Subaru",
+      "model": "Outback",
+      "clean_model": "Outback",
+      "brand": "subaru",
+      "years": [
+        2015,
+        2016,
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "SUBARU_OUTBACK_PREGLOBAL_2018",
+      "slug": "subaru_outback_preglobal_2018",
+      "make": "Subaru",
+      "model": "Outback",
+      "clean_model": "Outback",
+      "brand": "subaru",
+      "years": [
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "TESLA_MODEL_3",
+      "slug": "tesla_model_3",
+      "make": "Tesla",
+      "model": "Model 3 (with HW2.5)",
+      "clean_model": "Model 3",
+      "brand": "tesla",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "TESLA_MODEL_X",
+      "slug": "tesla_model_x",
+      "make": "Tesla",
+      "model": "Model X (with HW4)",
+      "clean_model": "Model X",
+      "brand": "tesla",
+      "years": [
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "TESLA_MODEL_Y",
+      "slug": "tesla_model_y",
+      "make": "Tesla",
+      "model": "Model Y (with HW3)",
+      "clean_model": "Model Y",
+      "brand": "tesla",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "TOYOTA_ALPHARD_TSS2",
+      "slug": "toyota_alphard_tss2",
+      "make": "Toyota",
+      "model": "Alphard",
+      "clean_model": "Alphard",
+      "brand": "toyota",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "TOYOTA_AVALON",
+      "slug": "toyota_avalon",
+      "make": "Toyota",
+      "model": "Avalon",
+      "clean_model": "Avalon",
+      "brand": "toyota",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "TOYOTA_AVALON_2019",
+      "slug": "toyota_avalon_2019",
+      "make": "Toyota",
+      "model": "Avalon",
+      "clean_model": "Avalon",
+      "brand": "toyota",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "TOYOTA_AVALON_TSS2",
+      "slug": "toyota_avalon_tss2",
+      "make": "Toyota",
+      "model": "Avalon",
+      "clean_model": "Avalon",
+      "brand": "toyota",
+      "years": [
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "TOYOTA_CAMRY",
+      "slug": "toyota_camry",
+      "make": "Toyota",
+      "model": "Camry",
+      "clean_model": "Camry",
+      "brand": "toyota",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "TOYOTA_CAMRY_TSS2",
+      "slug": "toyota_camry_tss2",
+      "make": "Toyota",
+      "model": "Camry",
+      "clean_model": "Camry",
+      "brand": "toyota",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "TOYOTA_CHR",
+      "slug": "toyota_chr",
+      "make": "Toyota",
+      "model": "C-HR",
+      "clean_model": "C-HR",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "TOYOTA_CHR_TSS2",
+      "slug": "toyota_chr_tss2",
+      "make": "Toyota",
+      "model": "C-HR",
+      "clean_model": "C-HR",
+      "brand": "toyota",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "TOYOTA_COROLLA",
+      "slug": "toyota_corolla",
+      "make": "Toyota",
+      "model": "Corolla",
+      "clean_model": "Corolla",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "TOYOTA_COROLLA_TSS2",
+      "slug": "toyota_corolla_tss2",
+      "make": "Lexus",
+      "model": "UX Hybrid",
+      "clean_model": "UX Hybrid",
+      "brand": "toyota",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "TOYOTA_HIGHLANDER",
+      "slug": "toyota_highlander",
+      "make": "Toyota",
+      "model": "Highlander",
+      "clean_model": "Highlander",
+      "brand": "toyota",
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "TOYOTA_HIGHLANDER_TSS2",
+      "slug": "toyota_highlander_tss2",
+      "make": "Toyota",
+      "model": "Highlander",
+      "clean_model": "Highlander",
+      "brand": "toyota",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "TOYOTA_MIRAI",
+      "slug": "toyota_mirai",
+      "make": "Toyota",
+      "model": "Mirai",
+      "clean_model": "Mirai",
+      "brand": "toyota",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "TOYOTA_PRIUS",
+      "slug": "toyota_prius",
+      "make": "Toyota",
+      "model": "Prius",
+      "clean_model": "Prius",
+      "brand": "toyota",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "TOYOTA_PRIUS_TSS2",
+      "slug": "toyota_prius_tss2",
+      "make": "Toyota",
+      "model": "Prius",
+      "clean_model": "Prius",
+      "brand": "toyota",
+      "years": [
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "TOYOTA_PRIUS_V",
+      "slug": "toyota_prius_v",
+      "make": "Toyota",
+      "model": "Prius v",
+      "clean_model": "Prius v",
+      "brand": "toyota",
+      "years": [
+        2017
+      ],
+      "latest_year": 2017
+    },
+    {
+      "platform": "TOYOTA_RAV4",
+      "slug": "toyota_rav4",
+      "make": "Toyota",
+      "model": "RAV4",
+      "clean_model": "RAV4",
+      "brand": "toyota",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "TOYOTA_RAV4H",
+      "slug": "toyota_rav4h",
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "clean_model": "RAV4 Hybrid",
+      "brand": "toyota",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "TOYOTA_RAV4_PRIME",
+      "slug": "toyota_rav4_prime",
+      "make": "Toyota",
+      "model": "RAV4 Prime",
+      "clean_model": "RAV4 Prime",
+      "brand": "toyota",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "TOYOTA_RAV4_TSS2",
+      "slug": "toyota_rav4_tss2",
+      "make": "Toyota",
+      "model": "RAV4",
+      "clean_model": "RAV4",
+      "brand": "toyota",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "TOYOTA_RAV4_TSS2_2022",
+      "slug": "toyota_rav4_tss2_2022",
+      "make": "Toyota",
+      "model": "RAV4",
+      "clean_model": "RAV4",
+      "brand": "toyota",
+      "years": [
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "TOYOTA_RAV4_TSS2_2023",
+      "slug": "toyota_rav4_tss2_2023",
+      "make": "Toyota",
+      "model": "RAV4",
+      "clean_model": "RAV4",
+      "brand": "toyota",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "TOYOTA_SIENNA",
+      "slug": "toyota_sienna",
+      "make": "Toyota",
+      "model": "Sienna",
+      "clean_model": "Sienna",
+      "brand": "toyota",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "latest_year": 2020
+    },
+    {
+      "platform": "TOYOTA_SIENNA_4TH_GEN",
+      "slug": "toyota_sienna_4th_gen",
+      "make": "Toyota",
+      "model": "Sienna",
+      "clean_model": "Sienna",
+      "brand": "toyota",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "TOYOTA_YARIS",
+      "slug": "toyota_yaris",
+      "make": "Toyota",
+      "model": "Yaris (Non-US only)",
+      "clean_model": "Yaris",
+      "brand": "toyota",
+      "years": [
+        2020,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_ARTEON_MK1",
+      "slug": "volkswagen_arteon_mk1",
+      "make": "Volkswagen",
+      "model": "Arteon",
+      "clean_model": "Arteon",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_ATLAS_MK1",
+      "slug": "volkswagen_atlas_mk1",
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "clean_model": "Atlas",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_CADDY_MK3",
+      "slug": "volkswagen_caddy_mk3",
+      "make": "Volkswagen",
+      "model": "Caddy",
+      "clean_model": "Caddy",
+      "brand": "volkswagen",
+      "years": [
+        2019
+      ],
+      "latest_year": 2019
+    },
+    {
+      "platform": "VOLKSWAGEN_CRAFTER_MK2",
+      "slug": "volkswagen_crafter_mk2",
+      "make": "MAN",
+      "model": "eTGE",
+      "clean_model": "eTGE",
+      "brand": "volkswagen",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "VOLKSWAGEN_GOLF_MK7",
+      "slug": "volkswagen_golf_mk7",
+      "make": "Volkswagen",
+      "model": "e-Golf",
+      "clean_model": "e-Golf",
+      "brand": "volkswagen",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "VOLKSWAGEN_ID4_MK1",
+      "slug": "volkswagen_id4_mk1",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "clean_model": "ID.4",
+      "brand": "volkswagen",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_ID4_MK2",
+      "slug": "volkswagen_id4_mk2",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "clean_model": "ID.4",
+      "brand": "volkswagen",
+      "years": [
+        2024,
+        2025
+      ],
+      "latest_year": 2025
+    },
+    {
+      "platform": "VOLKSWAGEN_JETTA_MK6",
+      "slug": "volkswagen_jetta_mk6",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "clean_model": "Jetta",
+      "brand": "volkswagen",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "latest_year": 2018
+    },
+    {
+      "platform": "VOLKSWAGEN_JETTA_MK7",
+      "slug": "volkswagen_jetta_mk7",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "clean_model": "Jetta",
+      "brand": "volkswagen",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_PASSAT_MK8",
+      "slug": "volkswagen_passat_mk8",
+      "make": "Volkswagen",
+      "model": "Passat",
+      "clean_model": "Passat",
+      "brand": "volkswagen",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "VOLKSWAGEN_PASSAT_NMS",
+      "slug": "volkswagen_passat_nms",
+      "make": "Volkswagen",
+      "model": "Passat NMS",
+      "clean_model": "Passat NMS",
+      "brand": "volkswagen",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "VOLKSWAGEN_POLO_MK6",
+      "slug": "volkswagen_polo_mk6",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "clean_model": "Polo",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_SHARAN_MK2",
+      "slug": "volkswagen_sharan_mk2",
+      "make": "SEAT",
+      "model": "Alhambra",
+      "clean_model": "Alhambra",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "latest_year": 2022
+    },
+    {
+      "platform": "VOLKSWAGEN_TAOS_MK1",
+      "slug": "volkswagen_taos_mk1",
+      "make": "Volkswagen",
+      "model": "Taos",
+      "clean_model": "Taos",
+      "brand": "volkswagen",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "VOLKSWAGEN_TCROSS_MK1",
+      "slug": "volkswagen_tcross_mk1",
+      "make": "Volkswagen",
+      "model": "T-Cross",
+      "clean_model": "T-Cross",
+      "brand": "volkswagen",
+      "years": [
+        2021
+      ],
+      "latest_year": 2021
+    },
+    {
+      "platform": "VOLKSWAGEN_TIGUAN_MK2",
+      "slug": "volkswagen_tiguan_mk2",
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "clean_model": "Tiguan",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "latest_year": 2024
+    },
+    {
+      "platform": "VOLKSWAGEN_TOURAN_MK2",
+      "slug": "volkswagen_touran_mk2",
+      "make": "Volkswagen",
+      "model": "Touran",
+      "clean_model": "Touran",
+      "brand": "volkswagen",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_TRANSPORTER_T61",
+      "slug": "volkswagen_transporter_t61",
+      "make": "Volkswagen",
+      "model": "California",
+      "clean_model": "California",
+      "brand": "volkswagen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    },
+    {
+      "platform": "VOLKSWAGEN_TROC_MK1",
+      "slug": "volkswagen_troc_mk1",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "clean_model": "T-Roc",
+      "brand": "volkswagen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "latest_year": 2023
+    }
+  ]
+}

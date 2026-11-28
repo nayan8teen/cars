@@ -1,0 +1,1729 @@
+{
+  "total_platforms": 256,
+  "covered_platforms": 252,
+  "missing_platforms": 4,
+  "by_make": {
+    "Hyundai": {
+      "total": 45,
+      "hero": 44,
+      "full_360": 0,
+      "missing": [
+        "hyundai_custin_1st_gen"
+      ]
+    },
+    "Kia": {
+      "total": 32,
+      "hero": 32,
+      "full_360": 20,
+      "missing": []
+    },
+    "Honda": {
+      "total": 27,
+      "hero": 26,
+      "full_360": 0,
+      "missing": [
+        "honda_nbox_2g"
+      ]
+    },
+    "Toyota": {
+      "total": 24,
+      "hero": 24,
+      "full_360": 0,
+      "missing": []
+    },
+    "Volkswagen": {
+      "total": 17,
+      "hero": 17,
+      "full_360": 0,
+      "missing": []
+    },
+    "Lexus": {
+      "total": 15,
+      "hero": 15,
+      "full_360": 0,
+      "missing": []
+    },
+    "Chevrolet": {
+      "total": 12,
+      "hero": 12,
+      "full_360": 0,
+      "missing": []
+    },
+    "Genesis": {
+      "total": 12,
+      "hero": 12,
+      "full_360": 0,
+      "missing": []
+    },
+    "Ford": {
+      "total": 11,
+      "hero": 11,
+      "full_360": 0,
+      "missing": []
+    },
+    "Subaru": {
+      "total": 10,
+      "hero": 10,
+      "full_360": 0,
+      "missing": []
+    },
+    "Acura": {
+      "total": 9,
+      "hero": 9,
+      "full_360": 0,
+      "missing": []
+    },
+    "\u0160koda": {
+      "total": 6,
+      "hero": 6,
+      "full_360": 0,
+      "missing": []
+    },
+    "Nissan": {
+      "total": 5,
+      "hero": 5,
+      "full_360": 0,
+      "missing": []
+    },
+    "Audi": {
+      "total": 4,
+      "hero": 4,
+      "full_360": 0,
+      "missing": []
+    },
+    "Cadillac": {
+      "total": 4,
+      "hero": 4,
+      "full_360": 0,
+      "missing": []
+    },
+    "Chrysler": {
+      "total": 4,
+      "hero": 4,
+      "full_360": 0,
+      "missing": []
+    },
+    "Tesla": {
+      "total": 3,
+      "hero": 3,
+      "full_360": 0,
+      "missing": []
+    },
+    "CUPRA": {
+      "total": 2,
+      "hero": 2,
+      "full_360": 0,
+      "missing": []
+    },
+    "Jeep": {
+      "total": 2,
+      "hero": 2,
+      "full_360": 0,
+      "missing": []
+    },
+    "Mazda": {
+      "total": 2,
+      "hero": 2,
+      "full_360": 0,
+      "missing": []
+    },
+    "Ram": {
+      "total": 2,
+      "hero": 2,
+      "full_360": 0,
+      "missing": []
+    },
+    "Buick": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    },
+    "comma": {
+      "total": 1,
+      "hero": 0,
+      "full_360": 0,
+      "missing": [
+        "comma_body"
+      ]
+    },
+    "Dodge": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    },
+    "GMC": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    },
+    "Porsche": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    },
+    "Rivian": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    },
+    "MAN": {
+      "total": 1,
+      "hero": 0,
+      "full_360": 0,
+      "missing": [
+        "volkswagen_crafter_mk2"
+      ]
+    },
+    "SEAT": {
+      "total": 1,
+      "hero": 1,
+      "full_360": 0,
+      "missing": []
+    }
+  },
+  "covered": [
+    {
+      "slug": "acura_adx",
+      "make": "Acura",
+      "model": "ADX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_ilx",
+      "make": "Acura",
+      "model": "ILX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_mdx_4g",
+      "make": "Acura",
+      "model": "MDX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_mdx_4g_mmr",
+      "make": "Acura",
+      "model": "MDX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_rdx",
+      "make": "Acura",
+      "model": "RDX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_rdx_3g",
+      "make": "Acura",
+      "model": "RDX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_rdx_3g_mmr",
+      "make": "Acura",
+      "model": "RDX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_tlx_2g",
+      "make": "Acura",
+      "model": "TLX",
+      "has_360": false
+    },
+    {
+      "slug": "acura_tlx_2g_mmr",
+      "make": "Acura",
+      "model": "TLX",
+      "has_360": false
+    },
+    {
+      "slug": "audi_a3_mk3",
+      "make": "Audi",
+      "model": "A3",
+      "has_360": false
+    },
+    {
+      "slug": "audi_q2_mk1",
+      "make": "Audi",
+      "model": "Q2",
+      "has_360": false
+    },
+    {
+      "slug": "audi_q3_mk2",
+      "make": "Audi",
+      "model": "Q3",
+      "has_360": false
+    },
+    {
+      "slug": "audi_q5_mk1",
+      "make": "Audi",
+      "model": "Q5",
+      "has_360": false
+    },
+    {
+      "slug": "buick_lacrosse",
+      "make": "Buick",
+      "model": "LaCrosse",
+      "has_360": false
+    },
+    {
+      "slug": "cadillac_escalade",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "has_360": false
+    },
+    {
+      "slug": "cadillac_escalade_esv",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "has_360": false
+    },
+    {
+      "slug": "cadillac_escalade_esv_2019",
+      "make": "Cadillac",
+      "model": "Escalade ESV",
+      "has_360": false
+    },
+    {
+      "slug": "cadillac_xt4",
+      "make": "Cadillac",
+      "model": "XT4",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_bolt_euv",
+      "make": "Chevrolet",
+      "model": "Bolt EUV",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc",
+      "make": "Chevrolet",
+      "model": "Bolt EV Non-ACC",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc_1st_gen",
+      "make": "Chevrolet",
+      "model": "Bolt EV Non-ACC",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_bolt_non_acc_2nd_gen",
+      "make": "Chevrolet",
+      "model": "Bolt EUV LT Non-ACC",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_equinox",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_equinox_non_acc_3rd_gen",
+      "make": "Chevrolet",
+      "model": "Equinox Non-ACC",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_malibu_non_acc_9th_gen",
+      "make": "Chevrolet",
+      "model": "Malibu Non-ACC",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_silverado",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_trailblazer",
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_traverse",
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_volt",
+      "make": "Chevrolet",
+      "model": "Volt",
+      "has_360": false
+    },
+    {
+      "slug": "chevrolet_volt_2019",
+      "make": "Chevrolet",
+      "model": "Volt",
+      "has_360": false
+    },
+    {
+      "slug": "chrysler_pacifica_2018",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "has_360": false
+    },
+    {
+      "slug": "chrysler_pacifica_2018_hybrid",
+      "make": "Chrysler",
+      "model": "Pacifica Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "chrysler_pacifica_2019_hybrid",
+      "make": "Chrysler",
+      "model": "Pacifica Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "chrysler_pacifica_2020",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "has_360": false
+    },
+    {
+      "slug": "cupra_born_mk1",
+      "make": "CUPRA",
+      "model": "Born",
+      "has_360": false
+    },
+    {
+      "slug": "dodge_durango",
+      "make": "Dodge",
+      "model": "Durango",
+      "has_360": false
+    },
+    {
+      "slug": "ford_bronco_sport_mk1",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "has_360": false
+    },
+    {
+      "slug": "ford_escape_mk4",
+      "make": "Ford",
+      "model": "Escape",
+      "has_360": false
+    },
+    {
+      "slug": "ford_escape_mk4_5",
+      "make": "Ford",
+      "model": "Escape",
+      "has_360": false
+    },
+    {
+      "slug": "ford_expedition_mk4",
+      "make": "Ford",
+      "model": "Expedition",
+      "has_360": false
+    },
+    {
+      "slug": "ford_explorer_mk6",
+      "make": "Ford",
+      "model": "Explorer",
+      "has_360": false
+    },
+    {
+      "slug": "ford_focus_mk4",
+      "make": "Ford",
+      "model": "Focus",
+      "has_360": false
+    },
+    {
+      "slug": "ford_f_150_lightning_mk1",
+      "make": "Ford",
+      "model": "F-150 Lightning",
+      "has_360": false
+    },
+    {
+      "slug": "ford_f_150_mk14",
+      "make": "Ford",
+      "model": "F-150",
+      "has_360": false
+    },
+    {
+      "slug": "ford_maverick_mk1",
+      "make": "Ford",
+      "model": "Maverick",
+      "has_360": false
+    },
+    {
+      "slug": "ford_mustang_mach_e_mk1",
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "has_360": false
+    },
+    {
+      "slug": "ford_ranger_mk2",
+      "make": "Ford",
+      "model": "Ranger",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_g70",
+      "make": "Genesis",
+      "model": "G70",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_g70_2020",
+      "make": "Genesis",
+      "model": "G70",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_g80",
+      "make": "Genesis",
+      "model": "G80",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_g80_2nd_gen_fl",
+      "make": "Genesis",
+      "model": "G80 (2.5T Advanced Trim, with HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_g90",
+      "make": "Genesis",
+      "model": "G90",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv60_ev_1st_gen",
+      "make": "Genesis",
+      "model": "GV60 (Advanced Trim)",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv70_1st_gen",
+      "make": "Genesis",
+      "model": "GV70 (2.5T Trim, without HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv70_electrified_1st_gen",
+      "make": "Genesis",
+      "model": "GV70 Electrified (Australia Only)",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv70_electrified_2nd_gen",
+      "make": "Genesis",
+      "model": "GV70 Electrified",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv80",
+      "make": "Genesis",
+      "model": "GV80",
+      "has_360": false
+    },
+    {
+      "slug": "genesis_gv80_2025",
+      "make": "Genesis",
+      "model": "GV80 (3.5T Prestige Trim, with HDA II & LFA2)",
+      "has_360": false
+    },
+    {
+      "slug": "gmc_acadia",
+      "make": "GMC",
+      "model": "Acadia",
+      "has_360": false
+    },
+    {
+      "slug": "honda_accord",
+      "make": "Honda",
+      "model": "Accord",
+      "has_360": false
+    },
+    {
+      "slug": "honda_accord_11g",
+      "make": "Honda",
+      "model": "Accord",
+      "has_360": false
+    },
+    {
+      "slug": "honda_city_7g",
+      "make": "Honda",
+      "model": "City (Brazil only)",
+      "has_360": false
+    },
+    {
+      "slug": "honda_civic",
+      "make": "Honda",
+      "model": "Civic",
+      "has_360": false
+    },
+    {
+      "slug": "honda_civic_2022",
+      "make": "Honda",
+      "model": "Civic",
+      "has_360": false
+    },
+    {
+      "slug": "honda_civic_bosch",
+      "make": "Honda",
+      "model": "Civic",
+      "has_360": false
+    },
+    {
+      "slug": "honda_clarity",
+      "make": "Honda",
+      "model": "Clarity",
+      "has_360": false
+    },
+    {
+      "slug": "honda_crv",
+      "make": "Honda",
+      "model": "CR-V",
+      "has_360": false
+    },
+    {
+      "slug": "honda_crv_5g",
+      "make": "Honda",
+      "model": "CR-V",
+      "has_360": false
+    },
+    {
+      "slug": "honda_crv_6g",
+      "make": "Honda",
+      "model": "CR-V",
+      "has_360": false
+    },
+    {
+      "slug": "honda_crv_hybrid",
+      "make": "Honda",
+      "model": "CR-V Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "honda_e",
+      "make": "Honda",
+      "model": "e",
+      "has_360": false
+    },
+    {
+      "slug": "honda_fit",
+      "make": "Honda",
+      "model": "Fit",
+      "has_360": false
+    },
+    {
+      "slug": "honda_freed",
+      "make": "Honda",
+      "model": "Freed",
+      "has_360": false
+    },
+    {
+      "slug": "honda_hrv",
+      "make": "Honda",
+      "model": "HR-V",
+      "has_360": false
+    },
+    {
+      "slug": "honda_hrv_3g",
+      "make": "Honda",
+      "model": "HR-V",
+      "has_360": false
+    },
+    {
+      "slug": "honda_insight",
+      "make": "Honda",
+      "model": "Insight",
+      "has_360": false
+    },
+    {
+      "slug": "honda_odyssey",
+      "make": "Honda",
+      "model": "Odyssey",
+      "has_360": false
+    },
+    {
+      "slug": "honda_odyssey_5g_mmr",
+      "make": "Honda",
+      "model": "Odyssey",
+      "has_360": false
+    },
+    {
+      "slug": "honda_odyssey_twn",
+      "make": "Honda",
+      "model": "Odyssey (Singapore)",
+      "has_360": false
+    },
+    {
+      "slug": "honda_passport_4g",
+      "make": "Honda",
+      "model": "Passport",
+      "has_360": false
+    },
+    {
+      "slug": "honda_pilot",
+      "make": "Honda",
+      "model": "Passport",
+      "has_360": false
+    },
+    {
+      "slug": "honda_pilot_4g",
+      "make": "Honda",
+      "model": "Pilot",
+      "has_360": false
+    },
+    {
+      "slug": "honda_pilot_4g_mmr",
+      "make": "Honda",
+      "model": "Pilot",
+      "has_360": false
+    },
+    {
+      "slug": "honda_prelude_6g",
+      "make": "Honda",
+      "model": "Prelude",
+      "has_360": false
+    },
+    {
+      "slug": "honda_ridgeline",
+      "make": "Honda",
+      "model": "Ridgeline",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_azera_6th_gen",
+      "make": "Hyundai",
+      "model": "Azera",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_azera_hev_6th_gen",
+      "make": "Hyundai",
+      "model": "Azera Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_azera_hev_7th_gen",
+      "make": "Hyundai",
+      "model": "AZERA Hybrid (with HDA II & LFA2)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_elantra",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_elantra_2021",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_elantra_2022_non_scc",
+      "make": "Hyundai",
+      "model": "Elantra Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_elantra_gt_i30",
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_elantra_hev_2021",
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_genesis",
+      "make": "Genesis",
+      "model": "G80",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq",
+      "make": "Hyundai",
+      "model": "Ioniq Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_5",
+      "make": "Hyundai",
+      "model": "Ioniq 5 (Southeast Asia and Europe only)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_5_pe",
+      "make": "Hyundai",
+      "model": "Ioniq 5 PE (with HDA II & LFA2)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_6",
+      "make": "Hyundai",
+      "model": "Ioniq 6 (with HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_9",
+      "make": "Hyundai",
+      "model": "Ioniq 9 (with HDA II & LFA2)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_ev_2020",
+      "make": "Hyundai",
+      "model": "Ioniq Electric",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_ev_ltd",
+      "make": "Hyundai",
+      "model": "Ioniq Electric",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_hev_2022",
+      "make": "Hyundai",
+      "model": "Ioniq Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_phev",
+      "make": "Hyundai",
+      "model": "Ioniq Plug-in Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_ioniq_phev_2019",
+      "make": "Hyundai",
+      "model": "Ioniq Plug-in Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona",
+      "make": "Hyundai",
+      "model": "Kona",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_2022",
+      "make": "Hyundai",
+      "model": "Kona",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_2nd_gen",
+      "make": "Hyundai",
+      "model": "Kona (without HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_ev",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_ev_2022",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_ev_2nd_gen",
+      "make": "Hyundai",
+      "model": "Kona Electric (with HDA II, Korea only)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_ev_non_scc",
+      "make": "Hyundai",
+      "model": "Kona Electric Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_hev",
+      "make": "Hyundai",
+      "model": "Kona Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_kona_non_scc",
+      "make": "Hyundai",
+      "model": "Kona Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_nexo_1st_gen",
+      "make": "Hyundai",
+      "model": "Nexo",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_palisade",
+      "make": "Hyundai",
+      "model": "Palisade",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_cruz_1st_gen",
+      "make": "Hyundai",
+      "model": "Santa Cruz",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_fe",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_fe_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_fe_hev_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_fe_hev_5th_gen",
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid (with HDA II & LFA2)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_santa_fe_phev_2022",
+      "make": "Hyundai",
+      "model": "Santa Fe Plug-in Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_sonata",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_sonata_2024",
+      "make": "Hyundai",
+      "model": "Sonata (without HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_sonata_hybrid",
+      "make": "Hyundai",
+      "model": "Sonata Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_sonata_lf",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_staria_4th_gen",
+      "make": "Hyundai",
+      "model": "Staria",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_tucson",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_tucson_4th_gen",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_veloster",
+      "make": "Hyundai",
+      "model": "Veloster",
+      "has_360": false
+    },
+    {
+      "slug": "hyundai_venue_2021_non_scc",
+      "make": "Hyundai",
+      "model": "Venue Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "jeep_grand_cherokee",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "has_360": false
+    },
+    {
+      "slug": "jeep_grand_cherokee_2019",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "has_360": false
+    },
+    {
+      "slug": "kia_carnival_4th_gen",
+      "make": "Kia",
+      "model": "Carnival",
+      "has_360": true
+    },
+    {
+      "slug": "kia_ceed",
+      "make": "Kia",
+      "model": "Ceed",
+      "has_360": false
+    },
+    {
+      "slug": "kia_ceed_phev",
+      "make": "Kia",
+      "model": "Ceed Plug-in Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "kia_ceed_phev_2022_non_scc",
+      "make": "Kia",
+      "model": "Ceed Plug-in Hybrid Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "kia_ev6",
+      "make": "Kia",
+      "model": "EV6 (Southeast Asia only)",
+      "has_360": true
+    },
+    {
+      "slug": "kia_ev6_2025",
+      "make": "Kia",
+      "model": "EV6 (with HDA I)",
+      "has_360": true
+    },
+    {
+      "slug": "kia_ev9",
+      "make": "Kia",
+      "model": "EV9",
+      "has_360": true
+    },
+    {
+      "slug": "kia_forte",
+      "make": "Kia",
+      "model": "Forte",
+      "has_360": false
+    },
+    {
+      "slug": "kia_forte_2019_non_scc",
+      "make": "Kia",
+      "model": "Forte Non-SCC",
+      "has_360": false
+    },
+    {
+      "slug": "kia_k5_2021",
+      "make": "Kia",
+      "model": "K5",
+      "has_360": true
+    },
+    {
+      "slug": "kia_k5_hev_2020",
+      "make": "Kia",
+      "model": "K5 Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_k7_2017",
+      "make": "Kia",
+      "model": "K7",
+      "has_360": false
+    },
+    {
+      "slug": "kia_k8_hev_1st_gen",
+      "make": "Kia",
+      "model": "K8 Hybrid (with HDA II)",
+      "has_360": false
+    },
+    {
+      "slug": "kia_niro_ev",
+      "make": "Kia",
+      "model": "Niro EV",
+      "has_360": true
+    },
+    {
+      "slug": "kia_niro_ev_2nd_gen",
+      "make": "Kia",
+      "model": "Niro EV (with HDA II)",
+      "has_360": true
+    },
+    {
+      "slug": "kia_niro_hev_2021",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_niro_hev_2nd_gen",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_niro_phev",
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_niro_phev_2022",
+      "make": "Kia",
+      "model": "Niro Plug-in Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_optima_g4",
+      "make": "Kia",
+      "model": "Optima",
+      "has_360": false
+    },
+    {
+      "slug": "kia_optima_g4_fl",
+      "make": "Kia",
+      "model": "Optima",
+      "has_360": false
+    },
+    {
+      "slug": "kia_optima_h_g4_fl",
+      "make": "Kia",
+      "model": "Optima Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "kia_seltos",
+      "make": "Kia",
+      "model": "Seltos",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sorento",
+      "make": "Kia",
+      "model": "Sorento",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sorento_4th_gen",
+      "make": "Kia",
+      "model": "Sorento",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sorento_hev_4th_gen",
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sorento_hev_4th_gen_lfa2",
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sportage_2026",
+      "make": "Kia",
+      "model": "Sportage (without HDA II)",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sportage_5th_gen",
+      "make": "Kia",
+      "model": "Sportage",
+      "has_360": true
+    },
+    {
+      "slug": "kia_sportage_hev_2026",
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "has_360": true
+    },
+    {
+      "slug": "kia_stinger",
+      "make": "Kia",
+      "model": "Stinger",
+      "has_360": false
+    },
+    {
+      "slug": "kia_stinger_2022",
+      "make": "Kia",
+      "model": "Stinger",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_cth",
+      "make": "Lexus",
+      "model": "CT Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_es",
+      "make": "Lexus",
+      "model": "ES",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_es_tss2",
+      "make": "Lexus",
+      "model": "ES",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_gs_f",
+      "make": "Lexus",
+      "model": "GS F",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_is",
+      "make": "Lexus",
+      "model": "IS",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_is_tss2",
+      "make": "Lexus",
+      "model": "IS",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_lc_tss2",
+      "make": "Lexus",
+      "model": "LC",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_ls",
+      "make": "Lexus",
+      "model": "LS",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_nx",
+      "make": "Lexus",
+      "model": "NX",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_nx_tss2",
+      "make": "Lexus",
+      "model": "NX",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_rc",
+      "make": "Lexus",
+      "model": "RC",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_rc_tss2",
+      "make": "Lexus",
+      "model": "RC",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_rx",
+      "make": "Lexus",
+      "model": "RX",
+      "has_360": false
+    },
+    {
+      "slug": "lexus_rx_tss2",
+      "make": "Lexus",
+      "model": "RX",
+      "has_360": false
+    },
+    {
+      "slug": "mazda_cx5_2022",
+      "make": "Mazda",
+      "model": "CX-5",
+      "has_360": false
+    },
+    {
+      "slug": "mazda_cx9_2021",
+      "make": "Mazda",
+      "model": "CX-9",
+      "has_360": false
+    },
+    {
+      "slug": "nissan_altima",
+      "make": "Nissan",
+      "model": "Altima",
+      "has_360": false
+    },
+    {
+      "slug": "nissan_leaf",
+      "make": "Nissan",
+      "model": "Leaf",
+      "has_360": false
+    },
+    {
+      "slug": "nissan_leaf_ic",
+      "make": "Nissan",
+      "model": "Leaf IC",
+      "has_360": false
+    },
+    {
+      "slug": "nissan_rogue",
+      "make": "Nissan",
+      "model": "Rogue",
+      "has_360": false
+    },
+    {
+      "slug": "nissan_xtrail",
+      "make": "Nissan",
+      "model": "X-Trail",
+      "has_360": false
+    },
+    {
+      "slug": "porsche_macan_mk1",
+      "make": "Porsche",
+      "model": "Macan",
+      "has_360": false
+    },
+    {
+      "slug": "ram_1500_5th_gen",
+      "make": "Ram",
+      "model": "1500",
+      "has_360": false
+    },
+    {
+      "slug": "ram_hd_5th_gen",
+      "make": "Ram",
+      "model": "2500",
+      "has_360": false
+    },
+    {
+      "slug": "rivian_r1",
+      "make": "Rivian",
+      "model": "R1S",
+      "has_360": false
+    },
+    {
+      "slug": "seat_ateca_mk1",
+      "make": "CUPRA",
+      "model": "Ateca",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_fabia_mk4",
+      "make": "\u0160koda",
+      "model": "Fabia",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_kamiq_mk1",
+      "make": "\u0160koda",
+      "model": "Kamiq",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_karoq_mk1",
+      "make": "\u0160koda",
+      "model": "Karoq",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_kodiaq_mk1",
+      "make": "\u0160koda",
+      "model": "Kodiaq",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_octavia_mk3",
+      "make": "\u0160koda",
+      "model": "Octavia",
+      "has_360": false
+    },
+    {
+      "slug": "skoda_superb_mk3",
+      "make": "\u0160koda",
+      "model": "Superb",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_ascent",
+      "make": "Subaru",
+      "model": "Ascent",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_forester",
+      "make": "Subaru",
+      "model": "Forester",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_forester_preglobal",
+      "make": "Subaru",
+      "model": "Forester",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_impreza",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_impreza_2020",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_legacy",
+      "make": "Subaru",
+      "model": "Legacy",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_legacy_preglobal",
+      "make": "Subaru",
+      "model": "Legacy",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_outback",
+      "make": "Subaru",
+      "model": "Outback",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_outback_preglobal",
+      "make": "Subaru",
+      "model": "Outback",
+      "has_360": false
+    },
+    {
+      "slug": "subaru_outback_preglobal_2018",
+      "make": "Subaru",
+      "model": "Outback",
+      "has_360": false
+    },
+    {
+      "slug": "tesla_model_3",
+      "make": "Tesla",
+      "model": "Model 3 (with HW2.5)",
+      "has_360": false
+    },
+    {
+      "slug": "tesla_model_x",
+      "make": "Tesla",
+      "model": "Model X (with HW4)",
+      "has_360": false
+    },
+    {
+      "slug": "tesla_model_y",
+      "make": "Tesla",
+      "model": "Model Y (with HW3)",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_alphard_tss2",
+      "make": "Toyota",
+      "model": "Alphard",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_avalon",
+      "make": "Toyota",
+      "model": "Avalon",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_avalon_2019",
+      "make": "Toyota",
+      "model": "Avalon",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_avalon_tss2",
+      "make": "Toyota",
+      "model": "Avalon",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_camry",
+      "make": "Toyota",
+      "model": "Camry",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_camry_tss2",
+      "make": "Toyota",
+      "model": "Camry",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_chr",
+      "make": "Toyota",
+      "model": "C-HR",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_chr_tss2",
+      "make": "Toyota",
+      "model": "C-HR",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_corolla",
+      "make": "Toyota",
+      "model": "Corolla",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_corolla_tss2",
+      "make": "Lexus",
+      "model": "UX Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_highlander",
+      "make": "Toyota",
+      "model": "Highlander",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_highlander_tss2",
+      "make": "Toyota",
+      "model": "Highlander",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_mirai",
+      "make": "Toyota",
+      "model": "Mirai",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_prius",
+      "make": "Toyota",
+      "model": "Prius",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_prius_tss2",
+      "make": "Toyota",
+      "model": "Prius",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_prius_v",
+      "make": "Toyota",
+      "model": "Prius v",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4",
+      "make": "Toyota",
+      "model": "RAV4",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4h",
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4_prime",
+      "make": "Toyota",
+      "model": "RAV4 Prime",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4_tss2",
+      "make": "Toyota",
+      "model": "RAV4",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4_tss2_2022",
+      "make": "Toyota",
+      "model": "RAV4",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_rav4_tss2_2023",
+      "make": "Toyota",
+      "model": "RAV4",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_sienna",
+      "make": "Toyota",
+      "model": "Sienna",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_sienna_4th_gen",
+      "make": "Toyota",
+      "model": "Sienna",
+      "has_360": false
+    },
+    {
+      "slug": "toyota_yaris",
+      "make": "Toyota",
+      "model": "Yaris (Non-US only)",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_arteon_mk1",
+      "make": "Volkswagen",
+      "model": "Arteon",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_atlas_mk1",
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_caddy_mk3",
+      "make": "Volkswagen",
+      "model": "Caddy",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_golf_mk7",
+      "make": "Volkswagen",
+      "model": "e-Golf",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_id4_mk1",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_id4_mk2",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_jetta_mk6",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_jetta_mk7",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_passat_mk8",
+      "make": "Volkswagen",
+      "model": "Passat",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_passat_nms",
+      "make": "Volkswagen",
+      "model": "Passat NMS",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_polo_mk6",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_sharan_mk2",
+      "make": "SEAT",
+      "model": "Alhambra",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_taos_mk1",
+      "make": "Volkswagen",
+      "model": "Taos",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_tcross_mk1",
+      "make": "Volkswagen",
+      "model": "T-Cross",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_tiguan_mk2",
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_touran_mk2",
+      "make": "Volkswagen",
+      "model": "Touran",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_transporter_t61",
+      "make": "Volkswagen",
+      "model": "California",
+      "has_360": false
+    },
+    {
+      "slug": "volkswagen_troc_mk1",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "has_360": false
+    }
+  ],
+  "missing": [
+    {
+      "slug": "comma_body",
+      "make": "comma",
+      "model": "body",
+      "latest_year": null
+    },
+    {
+      "slug": "honda_nbox_2g",
+      "make": "Honda",
+      "model": "N-Box",
+      "latest_year": 2018
+    },
+    {
+      "slug": "hyundai_custin_1st_gen",
+      "make": "Hyundai",
+      "model": "Custin",
+      "latest_year": 2023
+    },
+    {
+      "slug": "volkswagen_crafter_mk2",
+      "make": "MAN",
+      "model": "eTGE",
+      "latest_year": 2024
+    }
+  ]
+}
