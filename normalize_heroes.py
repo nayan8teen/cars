@@ -23,8 +23,11 @@ def normalize_one(path: Path, target_w: int = 1200) -> tuple[tuple[int, int], tu
     alpha = arr[..., 3]
     h, w = alpha.shape
 
-    # Use alpha > 24 for car body bounds (left, right, top) so wide faint shadows don't shrink the car.
-    body_ys, body_xs = np.where(alpha > 24)
+    # Use alpha > 180 for solid car body bounds (left, right, top) so wide semi-transparent
+    # floor shadows (e.g. Kia EV6/Sportage/Niro) don't shrink the car.
+    body_ys, body_xs = np.where(alpha > 180)
+    if len(body_xs) == 0 or len(body_ys) == 0:
+        body_ys, body_xs = np.where(alpha > 24)
     if len(body_xs) == 0 or len(body_ys) == 0:
         return orig_size, orig_size
 
